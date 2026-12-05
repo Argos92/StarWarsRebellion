@@ -1,0 +1,1378 @@
+{
+  "version": 1,
+  "board": "/assets/imported/1646a8eb5a09d204ba88df1923842af8fd604a7189129369a10d4b4296994e30.jpg",
+  "images": [
+    {
+      "name": "assets/003_Icon-BC_AC.png",
+      "url": "/assets/imported/6cc20b2f2ccb35806cec25a22a3f5c2b02948819050441080e6de95d76a77f39.png",
+      "sha256": "6cc20b2f2ccb35806cec25a22a3f5c2b02948819050441080e6de95d76a77f39",
+      "bytes": 17472,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/004_Icon-BC_CC.png",
+      "url": "/assets/imported/ddf581e2b10bc83a7bf7e4f4b94aedd4820f722d30127f4ca0a4c6e108ece8a7.png",
+      "sha256": "ddf581e2b10bc83a7bf7e4f4b94aedd4820f722d30127f4ca0a4c6e108ece8a7",
+      "bytes": 19330,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/005_resource.png",
+      "url": "/assets/imported/e37b312296ef92a2248a171b57e207df809833f07285c13490b80d6c5560ea75.png",
+      "sha256": "e37b312296ef92a2248a171b57e207df809833f07285c13490b80d6c5560ea75",
+      "bytes": 18548,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/006_Icon-BS_MCC.png",
+      "url": "/assets/imported/be3cbbbab6803c4d312e2f96facb7a224c2050e96aee6b105d692fd0c0dadcc3.png",
+      "sha256": "be3cbbbab6803c4d312e2f96facb7a224c2050e96aee6b105d692fd0c0dadcc3",
+      "bytes": 20654,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/007_Icon-BS_SD.png",
+      "url": "/assets/imported/91e65c7a87d7f957f900f580b25fa59c9182544039683f82a84b6e50aa3fcea9.png",
+      "sha256": "91e65c7a87d7f957f900f580b25fa59c9182544039683f82a84b6e50aa3fcea9",
+      "bytes": 19642,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/008_Icon-BT_GR75.png",
+      "url": "/assets/imported/20a3070693bf8e87b0ecced54b68e11ac6fcb6772db916b8db5db57e9b214873.png",
+      "sha256": "20a3070693bf8e87b0ecced54b68e11ac6fcb6772db916b8db5db57e9b214873",
+      "bytes": 11952,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/009_Icon-BT_TF.png",
+      "url": "/assets/imported/797a80f05cd2af5eb54541e9b38bef618492f27185172f2011ffd6294edcfe97.png",
+      "sha256": "797a80f05cd2af5eb54541e9b38bef618492f27185172f2011ffd6294edcfe97",
+      "bytes": 14865,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/010_Icon-BT_TS.png",
+      "url": "/assets/imported/2c3724c6718327dd90a2fafd1530ccddda5275d0be0da4b917f7fa040483a8f5.png",
+      "sha256": "2c3724c6718327dd90a2fafd1530ccddda5275d0be0da4b917f7fa040483a8f5",
+      "bytes": 11534,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/011_Icon-BT_UW.png",
+      "url": "/assets/imported/7bf8236ca3009ab2f193e455128fccc2dcd6af86cdb678508d40eadd7fc6253f.png",
+      "sha256": "7bf8236ca3009ab2f193e455128fccc2dcd6af86cdb678508d40eadd7fc6253f",
+      "bytes": 12664,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/012_Icon-BT_XW.png",
+      "url": "/assets/imported/d443005d33cf89977e8ddfb4d782599431f7d6b309cf8133302b14e54c5a5278.png",
+      "sha256": "d443005d33cf89977e8ddfb4d782599431f7d6b309cf8133302b14e54c5a5278",
+      "bytes": 12819,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/013_resource.png",
+      "url": "/assets/imported/7d48f19ad07806659b9fab075b5731c017efbe23ad61f504179f53e90565d52a.png",
+      "sha256": "7d48f19ad07806659b9fab075b5731c017efbe23ad61f504179f53e90565d52a",
+      "bytes": 13365,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/014_Icon-OC_AS.png",
+      "url": "/assets/imported/5bf945898a73d8c755183ad904c106748fe0e660184e49bf6e77c956f82135e8.png",
+      "sha256": "5bf945898a73d8c755183ad904c106748fe0e660184e49bf6e77c956f82135e8",
+      "bytes": 13624,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/015_resource.png",
+      "url": "/assets/imported/b1e8e8c88ca0620c22ff7ffd8765e7e16770907a6e275816d8916ac1a73b910d.png",
+      "sha256": "b1e8e8c88ca0620c22ff7ffd8765e7e16770907a6e275816d8916ac1a73b910d",
+      "bytes": 16887,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/016_Icon-OC_GAT.png",
+      "url": "/assets/imported/688b9259d1540c0bb9351b8f441421b8dbb240ea2a91b060fb59219556361d4f.png",
+      "sha256": "688b9259d1540c0bb9351b8f441421b8dbb240ea2a91b060fb59219556361d4f",
+      "bytes": 13595,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/017_resource.png",
+      "url": "/assets/imported/c1c9f4a68092bef54b19ff7e967e53a470e11a704938925408565ea222d34c0d.png",
+      "sha256": "c1c9f4a68092bef54b19ff7e967e53a470e11a704938925408565ea222d34c0d",
+      "bytes": 15017,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/018_resource.png",
+      "url": "/assets/imported/b2405d5167a099cfd57b15d51382345fdb7ca5e1923ea53e7854bc74c76150ab.png",
+      "sha256": "b2405d5167a099cfd57b15d51382345fdb7ca5e1923ea53e7854bc74c76150ab",
+      "bytes": 17989,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/019_Icon-OS_IC.png",
+      "url": "/assets/imported/3f130c99c42e5ce04fa0f96e0cd8f72a103721431a15e43f017e409da7a5ba3b.png",
+      "sha256": "3f130c99c42e5ce04fa0f96e0cd8f72a103721431a15e43f017e409da7a5ba3b",
+      "bytes": 14926,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/020_Icon-OS_SG.png",
+      "url": "/assets/imported/c6c3a5f48aa8903e96806e98bad19e0c2302ba6ea6a2e70fc390d6a01f30cbbf.png",
+      "sha256": "c6c3a5f48aa8903e96806e98bad19e0c2302ba6ea6a2e70fc390d6a01f30cbbf",
+      "bytes": 20676,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/021_resource.png",
+      "url": "/assets/imported/f75a8fa7aaa27210bd04ae9c6891bd513cd41cd4b70a6ca8ee8230553fc0a8a1.png",
+      "sha256": "f75a8fa7aaa27210bd04ae9c6891bd513cd41cd4b70a6ca8ee8230553fc0a8a1",
+      "bytes": 10032,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/022_resource.png",
+      "url": "/assets/imported/4293f06d69a6214195a0301ad411384cdd7ed1b703ab66e3e08d93699ba12206.png",
+      "sha256": "4293f06d69a6214195a0301ad411384cdd7ed1b703ab66e3e08d93699ba12206",
+      "bytes": 12588,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/023_resource.png",
+      "url": "/assets/imported/215a9b0046f57287f2ef81d6f7f5191763bb09d563c7a33d4a6959457870d26d.png",
+      "sha256": "215a9b0046f57287f2ef81d6f7f5191763bb09d563c7a33d4a6959457870d26d",
+      "bytes": 12972,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/024_resource.png",
+      "url": "/assets/imported/d2668a78ebd9bcbf7a8696f601f3748cdf7b310ad63d2ec1c7dac0c5418ce9a3.png",
+      "sha256": "d2668a78ebd9bcbf7a8696f601f3748cdf7b310ad63d2ec1c7dac0c5418ce9a3",
+      "bytes": 10123,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/025_Board-Probe.jpg",
+      "url": "/assets/imported/1669c1a2d9b98b477b9e9db9e1c542e399682dd421e093a38440756193a0c056.jpg",
+      "sha256": "1669c1a2d9b98b477b9e9db9e1c542e399682dd421e093a38440756193a0c056",
+      "bytes": 688329,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/030_Leader-Rebel-ChirrutImwe.jpg",
+      "url": "/assets/imported/d64468b8c03e198e86313fae76c890a34b846ad0f9e9026f8840b59698f7eca4.jpg",
+      "sha256": "d64468b8c03e198e86313fae76c890a34b846ad0f9e9026f8840b59698f7eca4",
+      "bytes": 734880,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/031_resource.jpg",
+      "url": "/assets/imported/1ff599a7150490df3148058b06d759d66bad4090ed618b682848096e13f35fd1.jpg",
+      "sha256": "1ff599a7150490df3148058b06d759d66bad4090ed618b682848096e13f35fd1",
+      "bytes": 696031,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/032_Leader-Rebel-CassianAndor.jpg",
+      "url": "/assets/imported/0600247cf5bbb38598e868dbb772a36ec2e8ba26a7abacafa5078c5778c9a31e.jpg",
+      "sha256": "0600247cf5bbb38598e868dbb772a36ec2e8ba26a7abacafa5078c5778c9a31e",
+      "bytes": 758742,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/033_resource.jpg",
+      "url": "/assets/imported/131e8de31f643e9ed1aa9ea5d900bdd3ad5bdd1d4eae081d5dd425766c2ed268.jpg",
+      "sha256": "131e8de31f643e9ed1aa9ea5d900bdd3ad5bdd1d4eae081d5dd425766c2ed268",
+      "bytes": 719298,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/034_resource.jpg",
+      "url": "/assets/imported/5279acff7739ab64eedc0c59e1ef468987a4d7e64e420278a2f896fb0cae9f90.jpg",
+      "sha256": "5279acff7739ab64eedc0c59e1ef468987a4d7e64e420278a2f896fb0cae9f90",
+      "bytes": 275094,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/035_Leader-Rebel-Chewbacca.jpg",
+      "url": "/assets/imported/435b261e129382d5f886ec07a0fa32f790778d5e797dbaccac0326ea196afa30.jpg",
+      "sha256": "435b261e129382d5f886ec07a0fa32f790778d5e797dbaccac0326ea196afa30",
+      "bytes": 313708,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/036_Leader-Rebel-LandoCalrissian.jpg",
+      "url": "/assets/imported/71cdd780ee29ba8887658178957623dfd9b7d2b7c5dd6118ad0608899aed1135.jpg",
+      "sha256": "71cdd780ee29ba8887658178957623dfd9b7d2b7c5dd6118ad0608899aed1135",
+      "bytes": 268405,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/037_resource.jpg",
+      "url": "/assets/imported/6a046c7b487d51be759084fba0442d6e5a57b1e3e9e2d1090872270b83440ee0.jpg",
+      "sha256": "6a046c7b487d51be759084fba0442d6e5a57b1e3e9e2d1090872270b83440ee0",
+      "bytes": 291612,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/038_resource.jpg",
+      "url": "/assets/imported/fd420deeea2e1bd7bb4d645ae1dfed1bb46b05fc2cd1387881a08fbc3a65521d.jpg",
+      "sha256": "fd420deeea2e1bd7bb4d645ae1dfed1bb46b05fc2cd1387881a08fbc3a65521d",
+      "bytes": 304230,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/039_resource.jpg",
+      "url": "/assets/imported/216d96038f437389ed9533e63e1bce768be0b5018f7f05a531c6134d18210dfb.jpg",
+      "sha256": "216d96038f437389ed9533e63e1bce768be0b5018f7f05a531c6134d18210dfb",
+      "bytes": 294258,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/040_Leader-Rebel-ObiWanKenobi.jpg",
+      "url": "/assets/imported/d0aa09ea33ab6fff514e7d68c08440ffaf70bd1485e96ea4023a9a71bf3715f3.jpg",
+      "sha256": "d0aa09ea33ab6fff514e7d68c08440ffaf70bd1485e96ea4023a9a71bf3715f3",
+      "bytes": 295471,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/041_Leader-Rebel-WedgeAntilles.jpg",
+      "url": "/assets/imported/95b7f9fb622d3cdaef20c6377f21612b11e39036977d0bbcd74eb606f7bd5e32.jpg",
+      "sha256": "95b7f9fb622d3cdaef20c6377f21612b11e39036977d0bbcd74eb606f7bd5e32",
+      "bytes": 309795,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/042_resource.jpg",
+      "url": "/assets/imported/d48d54d106f404a3f335267fd1e78b0ed1535d9325251d09a7bba808fafc13b2.jpg",
+      "sha256": "d48d54d106f404a3f335267fd1e78b0ed1535d9325251d09a7bba808fafc13b2",
+      "bytes": 300855,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/045_K2SO-icons.png",
+      "url": "/assets/imported/2f5cd8c14d870d459bc646617342aaee23a8c50ea9e05abe0bc592f55f0ed229.png",
+      "sha256": "2f5cd8c14d870d459bc646617342aaee23a8c50ea9e05abe0bc592f55f0ed229",
+      "bytes": 70489,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/046_MillenniumFalcon.png",
+      "url": "/assets/imported/ec0d1987c69deb353a2eb70dca19bc458bcfe7d0438b97f53900c478c27497dc.png",
+      "sha256": "ec0d1987c69deb353a2eb70dca19bc458bcfe7d0438b97f53900c478c27497dc",
+      "bytes": 60732,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/047_resource.png",
+      "url": "/assets/imported/7ad79f95dee5f0dc548226790f685050a3957c17fb73a336434732daad73527b.png",
+      "sha256": "7ad79f95dee5f0dc548226790f685050a3957c17fb73a336434732daad73527b",
+      "bytes": 69498,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/048_R2D2.png",
+      "url": "/assets/imported/72500843834123acf26a54c66d02f1ff8f2363b69e76a36b92956e0dfe46f414.png",
+      "sha256": "72500843834123acf26a54c66d02f1ff8f2363b69e76a36b92956e0dfe46f414",
+      "bytes": 67144,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/049_C3P0.png",
+      "url": "/assets/imported/c230f899ba6959a21e671c3947d21e65a7656ec4ee0a19cac17a32bddb7d3a34.png",
+      "sha256": "c230f899ba6959a21e671c3947d21e65a7656ec4ee0a19cac17a32bddb7d3a34",
+      "bytes": 63874,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/050_resource.jpg",
+      "url": "/assets/imported/1179bd63c4fcbb936d0df5097c33d570e56b8017b499bca5dd5816b0fb7b05d4.jpg",
+      "sha256": "1179bd63c4fcbb936d0df5097c33d570e56b8017b499bca5dd5816b0fb7b05d4",
+      "bytes": 35384,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/051_SabotageMarker.png",
+      "url": "/assets/imported/bf3cecb61f99683c6616a4d16961678197d91f3699b3a888e01ed9208cca67d7.png",
+      "sha256": "bf3cecb61f99683c6616a4d16961678197d91f3699b3a888e01ed9208cca67d7",
+      "bytes": 219629,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/052_BlockadeMarker.png",
+      "url": "/assets/imported/9915ff25a2f7f66379d9d868cc7b37bc95ff0ad868c151a1abedca71d70cb191.png",
+      "sha256": "9915ff25a2f7f66379d9d868cc7b37bc95ff0ad868c151a1abedca71d70cb191",
+      "bytes": 139366,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/053_resource.jpg",
+      "url": "/assets/imported/0824626e9840606b085b0944b3b8eaeb19be537a96b200ed7e1a4adce3f8a580.jpg",
+      "sha256": "0824626e9840606b085b0944b3b8eaeb19be537a96b200ed7e1a4adce3f8a580",
+      "bytes": 30746,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/054_resource.png",
+      "url": "/assets/imported/5f0072a41e75fa43267339e7788ba8e4c72ef7556cda99047063547445e8e274.png",
+      "sha256": "5f0072a41e75fa43267339e7788ba8e4c72ef7556cda99047063547445e8e274",
+      "bytes": 2122401,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/055_resource.jpg",
+      "url": "/assets/imported/17d762ad5ef0b3b600ba6c9eae45e34af60b4653b87751b84e134aa5f4e90f76.jpg",
+      "sha256": "17d762ad5ef0b3b600ba6c9eae45e34af60b4653b87751b84e134aa5f4e90f76",
+      "bytes": 31034,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/056_resource.png",
+      "url": "/assets/imported/aeecf204eeaedaaa85f1c060cc03308b69d16d1e5ab2bd3628eaf1b6211b6ee8.png",
+      "sha256": "aeecf204eeaedaaa85f1c060cc03308b69d16d1e5ab2bd3628eaf1b6211b6ee8",
+      "bytes": 72396,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/057_DarksideLure.png",
+      "url": "/assets/imported/86c4a153abcda1dd61615fd1c59e9b92a40705bb70909dfd74cce4d54eef4241.png",
+      "sha256": "86c4a153abcda1dd61615fd1c59e9b92a40705bb70909dfd74cce4d54eef4241",
+      "bytes": 74569,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/058_resource.png",
+      "url": "/assets/imported/a5881c6b65d27baee2111205d5155c0dcb48a3216397a93576689805eb0a0cef.png",
+      "sha256": "a5881c6b65d27baee2111205d5155c0dcb48a3216397a93576689805eb0a0cef",
+      "bytes": 73104,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/059_Captured.png",
+      "url": "/assets/imported/631de5e4772a1049e65f09a0502cbb0fdd02d364acfa596ce452dcca3e013ae5.png",
+      "sha256": "631de5e4772a1049e65f09a0502cbb0fdd02d364acfa596ce452dcca3e013ae5",
+      "bytes": 69573,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/064_resource.jpg",
+      "url": "/assets/imported/ed7396ad033dae0a0bdafa4227f5ec8b9a629a7638e0d0314f7e91dd0e64eb31.jpg",
+      "sha256": "ed7396ad033dae0a0bdafa4227f5ec8b9a629a7638e0d0314f7e91dd0e64eb31",
+      "bytes": 799710,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/065_resource.jpg",
+      "url": "/assets/imported/e8e488ec166d3888ffa4338b9e856e2e6c1678d27cabb28694d5e076ba6c2516.jpg",
+      "sha256": "e8e488ec166d3888ffa4338b9e856e2e6c1678d27cabb28694d5e076ba6c2516",
+      "bytes": 753307,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/066_Leader-Imperial-AdmiralMotti.jpg",
+      "url": "/assets/imported/a18d42296dcc89c937870f6ca39c0626d9861cfe6adfd89d045a73258860f149.jpg",
+      "sha256": "a18d42296dcc89c937870f6ca39c0626d9861cfe6adfd89d045a73258860f149",
+      "bytes": 749810,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/067_Leader-Imperial-DirectorKrennic.jpg",
+      "url": "/assets/imported/333753b01e8877f1a23fa5ac8fb348a28e4b7c6ee2452000b8e740326219a0b8.jpg",
+      "sha256": "333753b01e8877f1a23fa5ac8fb348a28e4b7c6ee2452000b8e740326219a0b8",
+      "bytes": 783664,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/068_Leader-Imperial-JanusGreejatus.jpg",
+      "url": "/assets/imported/82ab48936dda465eecb655203b14ccb058dfb0236662fd39b16d7f59e3933854.jpg",
+      "sha256": "82ab48936dda465eecb655203b14ccb058dfb0236662fd39b16d7f59e3933854",
+      "bytes": 293523,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/069_resource.jpg",
+      "url": "/assets/imported/ac69ec46b5fe6bd101b23c77243b7397a2fbb6415b669285f6de8647c8744179.jpg",
+      "sha256": "ac69ec46b5fe6bd101b23c77243b7397a2fbb6415b669285f6de8647c8744179",
+      "bytes": 557412,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/071_Leader-Imperial-GeneralVeers.jpg",
+      "url": "/assets/imported/bc095a99060b5817a6f27122c09364bf89e557963d6f396a17f0b98e35cd62b3.jpg",
+      "sha256": "bc095a99060b5817a6f27122c09364bf89e557963d6f396a17f0b98e35cd62b3",
+      "bytes": 286925,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/072_Leader-Imperial-ColonelYularen.jpg",
+      "url": "/assets/imported/d0e94b086a3e9fec870f4114cf2e0b2b4133c18c5a7c3f30e5aab03159a0f616.jpg",
+      "sha256": "d0e94b086a3e9fec870f4114cf2e0b2b4133c18c5a7c3f30e5aab03159a0f616",
+      "bytes": 291365,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/073_Leader-Imperial-BobaFett.jpg",
+      "url": "/assets/imported/77d80f821604cff88ba9fb7a906e37304dea54e15ebba7d9aaf3a26691e980cc.jpg",
+      "sha256": "77d80f821604cff88ba9fb7a906e37304dea54e15ebba7d9aaf3a26691e980cc",
+      "bytes": 292316,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/074_resource.jpg",
+      "url": "/assets/imported/c4f213e6a0117506cb72987bd3b43322061ebb95ca093525b55aff0ceffdcf13.jpg",
+      "sha256": "c4f213e6a0117506cb72987bd3b43322061ebb95ca093525b55aff0ceffdcf13",
+      "bytes": 310953,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/075_resource.jpg",
+      "url": "/assets/imported/edfcb61a752371c69a3b4135ef5855b736c1fc49e5783997283ac3f34e2073c1.jpg",
+      "sha256": "edfcb61a752371c69a3b4135ef5855b736c1fc49e5783997283ac3f34e2073c1",
+      "bytes": 305760,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/076_resource.jpg",
+      "url": "/assets/imported/4340c83490cbb22ba72d66cceb971c882494e63c96be27593b12c87bfbae29f3.jpg",
+      "sha256": "4340c83490cbb22ba72d66cceb971c882494e63c96be27593b12c87bfbae29f3",
+      "bytes": 306929,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/077_resource.png",
+      "url": "/assets/imported/a4ef85d995ab192cbd5bf85e8d85861d21d7da35566c2461b12b046e1af82cc9.png",
+      "sha256": "a4ef85d995ab192cbd5bf85e8d85861d21d7da35566c2461b12b046e1af82cc9",
+      "bytes": 313648,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/080_resource.png",
+      "url": "/assets/imported/418682b09ed6c624145c0fdc797b0e4e25fd2b346ace987afd8ba5332b7cc987.png",
+      "sha256": "418682b09ed6c624145c0fdc797b0e4e25fd2b346ace987afd8ba5332b7cc987",
+      "bytes": 280957,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/081_resource.png",
+      "url": "/assets/imported/a047dcea7d7fa89bc300a782cc24ae0a198bd1886a651245294a458d7da73948.png",
+      "sha256": "a047dcea7d7fa89bc300a782cc24ae0a198bd1886a651245294a458d7da73948",
+      "bytes": 281145,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/084_resource.png",
+      "url": "/assets/imported/7dcb035af12270b0e4d5090c7324066f9a376f4eb5f391929c9f883e65ee1e29.png",
+      "sha256": "7dcb035af12270b0e4d5090c7324066f9a376f4eb5f391929c9f883e65ee1e29",
+      "bytes": 100091,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/085_resource.png",
+      "url": "/assets/imported/54bea608f46a9d5d6bf3a4bc2d6b1863975786d0f5a2dacfc85c9470237c905c.png",
+      "sha256": "54bea608f46a9d5d6bf3a4bc2d6b1863975786d0f5a2dacfc85c9470237c905c",
+      "bytes": 29583,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/086_Board-Game.jpg",
+      "url": "/assets/imported/1646a8eb5a09d204ba88df1923842af8fd604a7189129369a10d4b4296994e30.jpg",
+      "sha256": "1646a8eb5a09d204ba88df1923842af8fd604a7189129369a10d4b4296994e30",
+      "bytes": 5942411,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/087_Deck-Action-RotE-Face.png",
+      "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+      "sha256": "ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098",
+      "bytes": 31526747,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/088_Deck-Action-RotE-Back.jpg",
+      "url": "/assets/imported/c2a5bab2c292081f54fec4760f7cb5b64dce658601dbf79c32a72422e9352a82.jpg",
+      "sha256": "c2a5bab2c292081f54fec4760f7cb5b64dce658601dbf79c32a72422e9352a82",
+      "bytes": 972416,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/089_Deck-Action-Imperial-Face.png",
+      "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+      "sha256": "e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913",
+      "bytes": 18779967,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/090_Deck-Action-Imperial-Back.jpg",
+      "url": "/assets/imported/26d4b74aabcc2a18250a2997d603137deb2da7442c8ed0a9824a07397ad8a9c4.jpg",
+      "sha256": "26d4b74aabcc2a18250a2997d603137deb2da7442c8ed0a9824a07397ad8a9c4",
+      "bytes": 1245246,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/091_Deck-Action-Rebel-Face.png",
+      "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+      "sha256": "f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7",
+      "bytes": 21844176,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/092_Deck-Action-Rebel-Back.jpg",
+      "url": "/assets/imported/8f02eafa0aa71ce4432702120bd90a44b97ae84691810132d57f6f138b011dae.jpg",
+      "sha256": "8f02eafa0aa71ce4432702120bd90a44b97ae84691810132d57f6f138b011dae",
+      "bytes": 1454159,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/093_resource.jpg",
+      "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+      "sha256": "541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df",
+      "bytes": 2450848,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/094_Card-Probe-Back.png",
+      "url": "/assets/imported/3de25f621bfcbf7f3bbb33dc3c7db40b0bf5dc826261f93bf9dd58dcfa96e91a.png",
+      "sha256": "3de25f621bfcbf7f3bbb33dc3c7db40b0bf5dc826261f93bf9dd58dcfa96e91a",
+      "bytes": 321835,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/097_Deck-Mission-Imperial-Face.png",
+      "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+      "sha256": "2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba",
+      "bytes": 7379119,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/098_Card-Mission-Imperial-Back.png",
+      "url": "/assets/imported/0271c040575c79294bc24cc131fd6c4523ae6a91a8044999c8a91691bc05585a.png",
+      "sha256": "0271c040575c79294bc24cc131fd6c4523ae6a91a8044999c8a91691bc05585a",
+      "bytes": 522436,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+      "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+      "sha256": "fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1",
+      "bytes": 23306471,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/104_Card-Mission-Rebel-Back.png",
+      "url": "/assets/imported/79211873de484f0a2e9189ee4bd0c6e266974b768b1c232b227db492b5aa03d6.png",
+      "sha256": "79211873de484f0a2e9189ee4bd0c6e266974b768b1c232b227db492b5aa03d6",
+      "bytes": 473269,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+      "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+      "sha256": "5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50",
+      "bytes": 20582872,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/107_Deck-Mission-Rebel-Face.png",
+      "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+      "sha256": "ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b",
+      "bytes": 31649901,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/109_AssaultTankCrate.jpg",
+      "url": "/assets/imported/3d4f2ac854d4976a09875196999149c5dfe29b9cb68b1376940e51a4f96fbeb6.jpg",
+      "sha256": "3d4f2ac854d4976a09875196999149c5dfe29b9cb68b1376940e51a4f96fbeb6",
+      "bytes": 30811,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/112_resource.jpg",
+      "url": "/assets/imported/3533655353aa4e57d823a87961aa1d7b897bb83ae50031cb1c3fc6b3b4324f3e.jpg",
+      "sha256": "3533655353aa4e57d823a87961aa1d7b897bb83ae50031cb1c3fc6b3b4324f3e",
+      "bytes": 30880,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/116_resource.jpg",
+      "url": "/assets/imported/7fd1605d7a9f3e5cd263ee4ecf17345f4455a72301db273f91008bc977a23a5b.jpg",
+      "sha256": "7fd1605d7a9f3e5cd263ee4ecf17345f4455a72301db273f91008bc977a23a5b",
+      "bytes": 31007,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/119_resource.jpg",
+      "url": "/assets/imported/1b337b42e601e42b69a58d6463498c7456d9eb75c243a88a3673d7f53ce6823e.jpg",
+      "sha256": "1b337b42e601e42b69a58d6463498c7456d9eb75c243a88a3673d7f53ce6823e",
+      "bytes": 31206,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/122_resource.jpg",
+      "url": "/assets/imported/0eedee09cab034406872b45892ce6fb48410e59a2038884f46a86ba5ed4dfe11.jpg",
+      "sha256": "0eedee09cab034406872b45892ce6fb48410e59a2038884f46a86ba5ed4dfe11",
+      "bytes": 30422,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/125_resource.jpg",
+      "url": "/assets/imported/2c6141d65895a821cf2d7bf84bd631df156fe0e6903d01c028204a267e64a254.jpg",
+      "sha256": "2c6141d65895a821cf2d7bf84bd631df156fe0e6903d01c028204a267e64a254",
+      "bytes": 30621,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/128_resource.jpg",
+      "url": "/assets/imported/a505c1e5a5e1231193dd5527309f8a249add76ef6a42d2f0285f1f91d838c7b8.jpg",
+      "sha256": "a505c1e5a5e1231193dd5527309f8a249add76ef6a42d2f0285f1f91d838c7b8",
+      "bytes": 30882,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/140_resource.jpg",
+      "url": "/assets/imported/ab9e7a5a3529cf7aff876ead782470be02091d1eb062c3af4cca5187663850ee.jpg",
+      "sha256": "ab9e7a5a3529cf7aff876ead782470be02091d1eb062c3af4cca5187663850ee",
+      "bytes": 30299,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/143_TIEStrikerCrate.jpg",
+      "url": "/assets/imported/bad71ae98fa26fcf168556b2f1eaaec3bde81b894a9b53bc32c050e660f5f443.jpg",
+      "sha256": "bad71ae98fa26fcf168556b2f1eaaec3bde81b894a9b53bc32c050e660f5f443",
+      "bytes": 30480,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/146_ShieldBunkerCrate.jpg",
+      "url": "/assets/imported/2fe593ad75d1547d2d9ce51d96029daf5b29547e889359ac2911c4d2cf7b0f65.jpg",
+      "sha256": "2fe593ad75d1547d2d9ce51d96029daf5b29547e889359ac2911c4d2cf7b0f65",
+      "bytes": 31084,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/150_Icon-OT_R.png",
+      "url": "/assets/imported/b1409d0f49dbeeb0d27762858a64ab744ce58506f38b381372e7097086f5b043.png",
+      "sha256": "b1409d0f49dbeeb0d27762858a64ab744ce58506f38b381372e7097086f5b043",
+      "bytes": 10201,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/151_Icon-OC_WV.png",
+      "url": "/assets/imported/ae0833d0bbe153e971609554c47e05740355be6275e566f61e29c56ffd6c5f70.png",
+      "sha256": "ae0833d0bbe153e971609554c47e05740355be6275e566f61e29c56ffd6c5f70",
+      "bytes": 18922,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/152_Icon-OS_JK.png",
+      "url": "/assets/imported/d61997c4bff1ce0b1b7bc64ac1e73423d2d10ff6805647b8f4ad232d3c767fe9.png",
+      "sha256": "d61997c4bff1ce0b1b7bc64ac1e73423d2d10ff6805647b8f4ad232d3c767fe9",
+      "bytes": 16877,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/153_Icon-BT_BW.png",
+      "url": "/assets/imported/7af4386552aa7c2a0b87b8bffb9c51f9cc5bc964789c1b888e49f08200b01c64.png",
+      "sha256": "7af4386552aa7c2a0b87b8bffb9c51f9cc5bc964789c1b888e49f08200b01c64",
+      "bytes": 12413,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/154_Icon-BT_AW.png",
+      "url": "/assets/imported/b600c5ee0a5c20e4a010b8cfc1abf6e5804a3bdd88414bbad3ba0340b2daeffb.png",
+      "sha256": "b600c5ee0a5c20e4a010b8cfc1abf6e5804a3bdd88414bbad3ba0340b2daeffb",
+      "bytes": 11567,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/155_Icon-BC_EC.png",
+      "url": "/assets/imported/f188e735997fbcbbd86291a198338fa86610fae2fb0debc8adfa1cd77b2651a7.png",
+      "sha256": "f188e735997fbcbbd86291a198338fa86610fae2fb0debc8adfa1cd77b2651a7",
+      "bytes": 32608,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/156_Icon-BC_HC.png",
+      "url": "/assets/imported/ed3f086eac95a704d33c32d87ad9548263a25bd39972b93f83e7d966b12165b6.png",
+      "sha256": "ed3f086eac95a704d33c32d87ad9548263a25bd39972b93f83e7d966b12165b6",
+      "bytes": 18408,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/157_Icon-BC_LF.png",
+      "url": "/assets/imported/5be8e6e9a42bbe08e03e413745e0b74903e7b5eff0de922e9163e6a3896eacbc.png",
+      "sha256": "5be8e6e9a42bbe08e03e413745e0b74903e7b5eff0de922e9163e6a3896eacbc",
+      "bytes": 15978,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/158_Icon-BS_MC75.png",
+      "url": "/assets/imported/648f3daf1a73606979b1451447185f566b43cd9a35bfbc63a0f03921af20a562.png",
+      "sha256": "648f3daf1a73606979b1451447185f566b43cd9a35bfbc63a0f03921af20a562",
+      "bytes": 19699,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/159_Icon-BS_MC80.png",
+      "url": "/assets/imported/a7ba5613326a75af16eb3bd90fe0ef090993d1fc1edcc426f0ecf4c2688337d7.png",
+      "sha256": "a7ba5613326a75af16eb3bd90fe0ef090993d1fc1edcc426f0ecf4c2688337d7",
+      "bytes": 20938,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/160_Icon-OT_DTHT.png",
+      "url": "/assets/imported/11760425f1f87203316b00a885baf810ded89264cad2cb94c5fdd8db7b980963.png",
+      "sha256": "11760425f1f87203316b00a885baf810ded89264cad2cb94c5fdd8db7b980963",
+      "bytes": 9258,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/161_Icon-OT_SCT.png",
+      "url": "/assets/imported/4bd925e54c9351ae0d64d88b6d17e7f21a220d4da54db855b87b7c868250fc59.png",
+      "sha256": "4bd925e54c9351ae0d64d88b6d17e7f21a220d4da54db855b87b7c868250fc59",
+      "bytes": 10649,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/162_Icon-BT_TI.png",
+      "url": "/assets/imported/f166c4d2c942c51b479558299292013a736711ce920afa5c24cfea4d281f100d.png",
+      "sha256": "f166c4d2c942c51b479558299292013a736711ce920afa5c24cfea4d281f100d",
+      "bytes": 12203,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/163_Icon-BT_TB.png",
+      "url": "/assets/imported/2478c7602907752248844fbde93d0e6bda556a634d93521a7fdce8a7984214e5.png",
+      "sha256": "2478c7602907752248844fbde93d0e6bda556a634d93521a7fdce8a7984214e5",
+      "bytes": 11692,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/164_Icon-BT_LS.png",
+      "url": "/assets/imported/b2c3eddb286e3c43a8b8bdf0217b1705a15c49df5472c46be701b8b5300b49e2.png",
+      "sha256": "b2c3eddb286e3c43a8b8bdf0217b1705a15c49df5472c46be701b8b5300b49e2",
+      "bytes": 12336,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/165_Icon-BC_LC.png",
+      "url": "/assets/imported/d9be9977eb1f8e47aaeaf8033bb7a0f8ff52d4c3cb6a8b7f5b7fdff26c02b47a.png",
+      "sha256": "d9be9977eb1f8e47aaeaf8033bb7a0f8ff52d4c3cb6a8b7f5b7fdff26c02b47a",
+      "bytes": 17011,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/181_UWingCrate.jpg",
+      "url": "/assets/imported/ea2a5e473cac0f763cfa99e332e95d78798774740821cada67a5395fa582246a.jpg",
+      "sha256": "ea2a5e473cac0f763cfa99e332e95d78798774740821cada67a5395fa582246a",
+      "bytes": 33361,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/187_resource.jpg",
+      "url": "/assets/imported/615c202c26e68456c32e6a1a265b3e90036688ddebc285d4007ec6795cfd60e4.jpg",
+      "sha256": "615c202c26e68456c32e6a1a265b3e90036688ddebc285d4007ec6795cfd60e4",
+      "bytes": 33921,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/191_resource.jpg",
+      "url": "/assets/imported/94883e4e8df8938164edb31a6c706d97fb80c06074a2fcd897c7a277011a654c.jpg",
+      "sha256": "94883e4e8df8938164edb31a6c706d97fb80c06074a2fcd897c7a277011a654c",
+      "bytes": 33758,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/194_resource.jpg",
+      "url": "/assets/imported/00ffd7dcfbb3fc9577c2179f6469ff4956a94ba6d521f24934c4ddcafd28302f.jpg",
+      "sha256": "00ffd7dcfbb3fc9577c2179f6469ff4956a94ba6d521f24934c4ddcafd28302f",
+      "bytes": 33854,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/197_resource.jpg",
+      "url": "/assets/imported/7869e4775086cbabb92d36201792d08f15ceef48c9259e35f6d97775b1e7447e.jpg",
+      "sha256": "7869e4775086cbabb92d36201792d08f15ceef48c9259e35f6d97775b1e7447e",
+      "bytes": 33981,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/199_ResolveCombat.jpg",
+      "url": "/assets/imported/907b40486991d0359f7a405f8e48fad8083c7a28605dd5790989258d86c4fab4.jpg",
+      "sha256": "907b40486991d0359f7a405f8e48fad8083c7a28605dd5790989258d86c4fab4",
+      "bytes": 122058,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/200_GreenDice.jpg",
+      "url": "/assets/imported/4b2ccd53c677294fc5964062267983ec23510d78e3c3bd7ad5f92faf4ba9ec78.jpg",
+      "sha256": "4b2ccd53c677294fc5964062267983ec23510d78e3c3bd7ad5f92faf4ba9ec78",
+      "bytes": 133204,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/201_BlackDice.png",
+      "url": "/assets/imported/778f046c6b6b0844e03bfd351c4e1d1688a8a3d52b47cbbaabb7ca277a9c071c.png",
+      "sha256": "778f046c6b6b0844e03bfd351c4e1d1688a8a3d52b47cbbaabb7ca277a9c071c",
+      "bytes": 244336,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/202_RedDice.jpg",
+      "url": "/assets/imported/8a6649ac4b937365224a9590743a34cf6af3496e1112c16a2dbedaa06c07c788.jpg",
+      "sha256": "8a6649ac4b937365224a9590743a34cf6af3496e1112c16a2dbedaa06c07c788",
+      "bytes": 165751,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/203_RebelPanel1.png",
+      "url": "/assets/imported/ad914034318c2222f4ee8e854d419cb97717fba26b1b0d935b6f42c3ea384d28.png",
+      "sha256": "ad914034318c2222f4ee8e854d419cb97717fba26b1b0d935b6f42c3ea384d28",
+      "bytes": 17589,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/204_Queue.png",
+      "url": "/assets/imported/cb8e9a96de8b4953b5594209c60e1d232a13a5c34c39f1a37557d4b2f76e80d5.png",
+      "sha256": "cb8e9a96de8b4953b5594209c60e1d232a13a5c34c39f1a37557d4b2f76e80d5",
+      "bytes": 112577,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/205_resource.png",
+      "url": "/assets/imported/bbcd3e36f408d8c712fa885513e52c6083b8575ac13493f8d5835ce04cc5f2cd.png",
+      "sha256": "bbcd3e36f408d8c712fa885513e52c6083b8575ac13493f8d5835ce04cc5f2cd",
+      "bytes": 36899,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/206_RebelDamageCrate.jpg",
+      "url": "/assets/imported/3a0fa442931e3d5e653976c034c736694781612ad32e4572f21f795daaf0f872.jpg",
+      "sha256": "3a0fa442931e3d5e653976c034c736694781612ad32e4572f21f795daaf0f872",
+      "bytes": 249730,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/207_resource.png",
+      "url": "/assets/imported/3220522d0579c2fa9dfeca9ec338037bdf3cc359923a31593b4bb8a6ec01ad59.png",
+      "sha256": "3220522d0579c2fa9dfeca9ec338037bdf3cc359923a31593b4bb8a6ec01ad59",
+      "bytes": 24531,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/208_DamageMarker-RedDirectHit.png",
+      "url": "/assets/imported/058aab10102fc3573c58ef9c7e50a162c0566f92c9ceb635b755e432198f0ec0.png",
+      "sha256": "058aab10102fc3573c58ef9c7e50a162c0566f92c9ceb635b755e432198f0ec0",
+      "bytes": 21423,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/209_DamageMarker-RedHit.png",
+      "url": "/assets/imported/e81861b1f121b7a0983144210055e31db99d57b84011668f8b8698c965eecb77.png",
+      "sha256": "e81861b1f121b7a0983144210055e31db99d57b84011668f8b8698c965eecb77",
+      "bytes": 21019,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/210_DamageMarker-BlackDirectHit.png",
+      "url": "/assets/imported/1a507936e2bb0808a3265b832d41bbae316f386c6dfaa6686fb49e23eadedf9b.png",
+      "sha256": "1a507936e2bb0808a3265b832d41bbae316f386c6dfaa6686fb49e23eadedf9b",
+      "bytes": 21758,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/211_DamageMarker-BlackHit.png",
+      "url": "/assets/imported/1d1301c7dbd8604024275ae284530038537d1c7a5ae967c903c43418df3753dd.png",
+      "sha256": "1d1301c7dbd8604024275ae284530038537d1c7a5ae967c903c43418df3753dd",
+      "bytes": 21542,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/212_DamageMarker-GreenDirectHit.png",
+      "url": "/assets/imported/fdba1fd1166b9e3576748bd963d1c5f41e5ce66d9331f20364ae690e2a6d6500.png",
+      "sha256": "fdba1fd1166b9e3576748bd963d1c5f41e5ce66d9331f20364ae690e2a6d6500",
+      "bytes": 20239,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/213_resource.jpg",
+      "url": "/assets/imported/bbf8675b631ca430f1d4f1b2e40e5b792495499cf019d07355aa3f0440365aff.jpg",
+      "sha256": "bbf8675b631ca430f1d4f1b2e40e5b792495499cf019d07355aa3f0440365aff",
+      "bytes": 33201,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/219_LoyaltyLandedMarker.png",
+      "url": "/assets/imported/f3d443374c2e13823bce05512ede77fdb28557a64bd752e7e6f7ecd10c0caaf0.png",
+      "sha256": "f3d443374c2e13823bce05512ede77fdb28557a64bd752e7e6f7ecd10c0caaf0",
+      "bytes": 13716,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/221_RebelCellMarker.png",
+      "url": "/assets/imported/792eebd4e75708ffc478f76cb814bc2e5bbebc2f5aa3bb2bde257fa172810f36.png",
+      "sha256": "792eebd4e75708ffc478f76cb814bc2e5bbebc2f5aa3bb2bde257fa172810f36",
+      "bytes": 22826,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/222_ShowNoFearMarker.png",
+      "url": "/assets/imported/85d15b7fc45b0a905ed97c90e2e95f8bba7467cc867f97bdfe4a279c210d3b87.png",
+      "sha256": "85d15b7fc45b0a905ed97c90e2e95f8bba7467cc867f97bdfe4a279c210d3b87",
+      "bytes": 18349,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/223_SecureThePlansMarker.png",
+      "url": "/assets/imported/72695a83560f3d1ed11bfd741027f478b164e4f0f26a081f43234d8fe0748545.png",
+      "sha256": "72695a83560f3d1ed11bfd741027f478b164e4f0f26a081f43234d8fe0748545",
+      "bytes": 23163,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/232_Board-Rebel-Assignments.jpg",
+      "url": "/assets/imported/a1e43969ee55f845369c68779f22773627ef6b4f28bed85914e3b62f57da58f0.jpg",
+      "sha256": "a1e43969ee55f845369c68779f22773627ef6b4f28bed85914e3b62f57da58f0",
+      "bytes": 148737,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/233_Board-Imperial-Assignments.jpg",
+      "url": "/assets/imported/b5a39da1fbe60e5457aa7dc48cc64fb8f2f82c335b07865fa34f4d8ef64827f1.jpg",
+      "sha256": "b5a39da1fbe60e5457aa7dc48cc64fb8f2f82c335b07865fa34f4d8ef64827f1",
+      "bytes": 146743,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/236_Leader-Rebel-MonMothma.jpg",
+      "url": "/assets/imported/a45529039aa40dc4138e8ac97d67932432311b1ead92fe29864e801ea3344c79.jpg",
+      "sha256": "a45529039aa40dc4138e8ac97d67932432311b1ead92fe29864e801ea3344c79",
+      "bytes": 282094,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/237_resource.jpg",
+      "url": "/assets/imported/4a1ef0b059b04603666cbd0e3b4802f0d99d20d0ec11526baaf864df61f3f281.jpg",
+      "sha256": "4a1ef0b059b04603666cbd0e3b4802f0d99d20d0ec11526baaf864df61f3f281",
+      "bytes": 310928,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/238_resource.jpg",
+      "url": "/assets/imported/96b7067676438f5e2b5af0e7dfe6ef763a22b43d1963585e15323a79473c258b.jpg",
+      "sha256": "96b7067676438f5e2b5af0e7dfe6ef763a22b43d1963585e15323a79473c258b",
+      "bytes": 282210,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/239_Leader-Rebel-PrincessLeia.jpg",
+      "url": "/assets/imported/dc8fa5f305a0486b22013aed2e7c2f382342e1f6842af9f792e8f0102aee6b4a.jpg",
+      "sha256": "dc8fa5f305a0486b22013aed2e7c2f382342e1f6842af9f792e8f0102aee6b4a",
+      "bytes": 286857,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/240_Leader-Imperial-EmperorPalpatine.jpg",
+      "url": "/assets/imported/97215ae0290c25b448fa36671801835f128fa74bb9b0b53e3973ac673915adc5.jpg",
+      "sha256": "97215ae0290c25b448fa36671801835f128fa74bb9b0b53e3973ac673915adc5",
+      "bytes": 304460,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/241_resource.jpg",
+      "url": "/assets/imported/3596eb3cb2bfffbccb1aa72db43c54e94804b80451fdc25bd2155f7f8654c015.jpg",
+      "sha256": "3596eb3cb2bfffbccb1aa72db43c54e94804b80451fdc25bd2155f7f8654c015",
+      "bytes": 300223,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/242_Leader-Imperial-GeneralTagge.jpg",
+      "url": "/assets/imported/3d943182c8c4566873259e8516bf29a9c5308a6c0069453698c61e5656215856.jpg",
+      "sha256": "3d943182c8c4566873259e8516bf29a9c5308a6c0069453698c61e5656215856",
+      "bytes": 295512,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/243_Leader-Imperial-DarthVader.jpg",
+      "url": "/assets/imported/9405693b32f72397989fd1659917744042fd51039e0ac6fd74692ecf76e4da42.jpg",
+      "sha256": "9405693b32f72397989fd1659917744042fd51039e0ac6fd74692ecf76e4da42",
+      "bytes": 295643,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/244_RebellionRotEBox.jpg",
+      "url": "/assets/imported/2c7f72139039b0cb28a0f41de201a6c25e34b50314ba19adc496b0134c5ba65f.jpg",
+      "sha256": "2c7f72139039b0cb28a0f41de201a6c25e34b50314ba19adc496b0134c5ba65f",
+      "bytes": 347243,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/260_DEATH STAR.jpg",
+      "url": "/assets/imported/c2165da2ea8fdaaa08af1aca92bc95167b3542a91be2b343dca85c82a5099713.jpg",
+      "sha256": "c2165da2ea8fdaaa08af1aca92bc95167b3542a91be2b343dca85c82a5099713",
+      "bytes": 153136,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/270_Hammerhead_Corvette.jpg",
+      "url": "/assets/imported/ae755885e1ecb8934fea26834d4ccafc094081ae75e327f0154af44eb69c123f.jpg",
+      "sha256": "ae755885e1ecb8934fea26834d4ccafc094081ae75e327f0154af44eb69c123f",
+      "bytes": 170230,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/272_LightFreighterSkin.jpg",
+      "url": "/assets/imported/c719a7517276c98c3c6de13662791eba5caebd95468256fdbba2696ab9c5efc8.jpg",
+      "sha256": "c719a7517276c98c3c6de13662791eba5caebd95468256fdbba2696ab9c5efc8",
+      "bytes": 196771,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/277_MYUSlBZ.jpg",
+      "url": "/assets/imported/998ba4e46a50a59e31692673a883abcae0bb06cc8667e7b11a86d272cd1c3182.jpg",
+      "sha256": "998ba4e46a50a59e31692673a883abcae0bb06cc8667e7b11a86d272cd1c3182",
+      "bytes": 112734,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+      "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+      "sha256": "a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8",
+      "bytes": 6855942,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/321_resource.jpg",
+      "url": "/assets/imported/34e1f116f34f15fe97af7bad00407b2b65f9be089479d9a64fbe17030e0cc068.jpg",
+      "sha256": "34e1f116f34f15fe97af7bad00407b2b65f9be089479d9a64fbe17030e0cc068",
+      "bytes": 121439,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+      "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+      "sha256": "44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911",
+      "bytes": 6788173,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/323_resource.jpg",
+      "url": "/assets/imported/2e41bd4c95724f49a34d584a865312f11c3bc42007725b4598daa0c769abb419.jpg",
+      "sha256": "2e41bd4c95724f49a34d584a865312f11c3bc42007725b4598daa0c769abb419",
+      "bytes": 111216,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+      "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+      "sha256": "8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb",
+      "bytes": 6887671,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/325_Card-AdvancedTactic-Ground-Imperial-Back.jpg",
+      "url": "/assets/imported/b9906b9d2ea90ba8d4e930fb463059d99b6d5360c08804e511c6f8da4bea7480.jpg",
+      "sha256": "b9906b9d2ea90ba8d4e930fb463059d99b6d5360c08804e511c6f8da4bea7480",
+      "bytes": 115791,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+      "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+      "sha256": "b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397",
+      "bytes": 6822438,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/327_Card-AdvancedTactic-Space-Imperial-Back.jpg",
+      "url": "/assets/imported/2b96637757aa06752fa4269daf9adbee385151e4738744825ac707425f01cd4b.jpg",
+      "sha256": "2b96637757aa06752fa4269daf9adbee385151e4738744825ac707425f01cd4b",
+      "bytes": 110852,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/329_NeutralMarker2.png",
+      "url": "/assets/imported/c7f7ca351779f78bb4b98c019c3d04138c251b01611db2bfcefe6305bb47c400.png",
+      "sha256": "c7f7ca351779f78bb4b98c019c3d04138c251b01611db2bfcefe6305bb47c400",
+      "bytes": 56681,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/330_SubjugatedMarker2.png",
+      "url": "/assets/imported/a0f839f0e7e01462f3c0a8535c9d944bba21b96752b12795dd5d6dd32f286fe2.png",
+      "sha256": "a0f839f0e7e01462f3c0a8535c9d944bba21b96752b12795dd5d6dd32f286fe2",
+      "bytes": 55077,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/331_ImperialLoyaltyMarker2.png",
+      "url": "/assets/imported/47bd765bcac01192ba228ffdeacd89684580f954720872a26a3b042724b06ba9.png",
+      "sha256": "47bd765bcac01192ba228ffdeacd89684580f954720872a26a3b042724b06ba9",
+      "bytes": 55875,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/332_RebelLoyaltyMarker2.png",
+      "url": "/assets/imported/952e0dbcb570f76157cc0b9ce509c4a3a5e161d93dbddaa2f0dc2af37c18c473.png",
+      "sha256": "952e0dbcb570f76157cc0b9ce509c4a3a5e161d93dbddaa2f0dc2af37c18c473",
+      "bytes": 53432,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/333_SubjugatedRebelMarker2.png",
+      "url": "/assets/imported/10890a4b48202b2aa502754ff3ec11d39bea8549d56b96dcfe34e4bd7503703f.png",
+      "sha256": "10890a4b48202b2aa502754ff3ec11d39bea8549d56b96dcfe34e4bd7503703f",
+      "bytes": 54678,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/334_Board-Battle3.png",
+      "url": "/assets/imported/7e8d716849c6ad203a9f0a1ce16ffe8927db0c334497981a180dcb8121b20d97.png",
+      "sha256": "7e8d716849c6ad203a9f0a1ce16ffe8927db0c334497981a180dcb8121b20d97",
+      "bytes": 533304,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/405_2-Unknown.png",
+      "url": "/assets/imported/6909dd737eed6ce6e227c9e648e7e4003ab4d181621b19a2d19636df64f05121.png",
+      "sha256": "6909dd737eed6ce6e227c9e648e7e4003ab4d181621b19a2d19636df64f05121",
+      "bytes": 12607,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/406_3-Imperial.png",
+      "url": "/assets/imported/735b5ddca662bccdb9c1074d626a590903311455fa21f6341a31e5f3ba3be8eb.png",
+      "sha256": "735b5ddca662bccdb9c1074d626a590903311455fa21f6341a31e5f3ba3be8eb",
+      "bytes": 19258,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/407_1-Trooper.png",
+      "url": "/assets/imported/b661488760c8b6515acee73bea0d16ca51186e7f41f8bfbb2d63fc5237bbd752.png",
+      "sha256": "b661488760c8b6515acee73bea0d16ca51186e7f41f8bfbb2d63fc5237bbd752",
+      "bytes": 60678,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/408_6-Vader.png",
+      "url": "/assets/imported/347b1e6ca66e55be7ab21020c5e607c457f80512e1ea78c8727bc447cc37305b.png",
+      "sha256": "347b1e6ca66e55be7ab21020c5e607c457f80512e1ea78c8727bc447cc37305b",
+      "bytes": 123932,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/409_4-Probed.png",
+      "url": "/assets/imported/b1f5dccd55998660566434fce40f8291d3a8a8f56ed0bb23768d994d58be1205.png",
+      "sha256": "b1f5dccd55998660566434fce40f8291d3a8a8f56ed0bb23768d994d58be1205",
+      "bytes": 49578,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/410_5-Rebel.png",
+      "url": "/assets/imported/168db5be128df9247aa858a05950cdaec9ccf55618b38f30442df7366ae62042.png",
+      "sha256": "168db5be128df9247aa858a05950cdaec9ccf55618b38f30442df7366ae62042",
+      "bytes": 19861,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/413_Probe1.png",
+      "url": "/assets/imported/b8f2d461d602c0d80cd9e37f36a3d40197b6e90be331814b8452eb6a31952a14.png",
+      "sha256": "b8f2d461d602c0d80cd9e37f36a3d40197b6e90be331814b8452eb6a31952a14",
+      "bytes": 57813,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/414_Probe2.png",
+      "url": "/assets/imported/3f8666761da91fc01527dbf07df63f59ee8d601b21cac60003d168cc670c85a5.png",
+      "sha256": "3f8666761da91fc01527dbf07df63f59ee8d601b21cac60003d168cc670c85a5",
+      "bytes": 57568,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/415_Probe3.png",
+      "url": "/assets/imported/fbd561b96aefaf8a38ba9cc39085d67bc18db883848b097bf69c6e42eac15a67.png",
+      "sha256": "fbd561b96aefaf8a38ba9cc39085d67bc18db883848b097bf69c6e42eac15a67",
+      "bytes": 57376,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/416_Probe4.png",
+      "url": "/assets/imported/f1c4c6961e5ba77ce4c56f04b69bdaa2e8979e5c19117edabb29e56b55ccd661.png",
+      "sha256": "f1c4c6961e5ba77ce4c56f04b69bdaa2e8979e5c19117edabb29e56b55ccd661",
+      "bytes": 56792,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/417_Probe5.png",
+      "url": "/assets/imported/5529441aef927f9bb0cd6631320b507e19df4ec549ccdf26667e6cadd9ea84f0.png",
+      "sha256": "5529441aef927f9bb0cd6631320b507e19df4ec549ccdf26667e6cadd9ea84f0",
+      "bytes": 70073,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/418_Probe6.png",
+      "url": "/assets/imported/f925c4e0661a49be891f92388cef02f7405848a02d2c973d9261d5b2ce546ad0.png",
+      "sha256": "f925c4e0661a49be891f92388cef02f7405848a02d2c973d9261d5b2ce546ad0",
+      "bytes": 57578,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/419_Probe7.png",
+      "url": "/assets/imported/596d21019015939075a1dad809be38ca76670db76bc3eb249d124d4ff1299a80.png",
+      "sha256": "596d21019015939075a1dad809be38ca76670db76bc3eb249d124d4ff1299a80",
+      "bytes": 69642,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/420_Probe8.png",
+      "url": "/assets/imported/613c6da3f1f6f2191e5632f635654c0eac8d74c28f1439cb0e81a87a2d35f3a1.png",
+      "sha256": "613c6da3f1f6f2191e5632f635654c0eac8d74c28f1439cb0e81a87a2d35f3a1",
+      "bytes": 56437,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/423_Deck-Tactic-Ground.jpg",
+      "url": "/assets/imported/e02961d568d1240ad11d03417faba0879d1fff5259a4df90ce83f6d90e59ed51.jpg",
+      "sha256": "e02961d568d1240ad11d03417faba0879d1fff5259a4df90ce83f6d90e59ed51",
+      "bytes": 1138811,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/424_Card-Tactic-Ground-Back.png",
+      "url": "/assets/imported/946cc70a08075244c4a9b62ab79f50cb6700d8ac0aba07db5fda2216fcfcc1b0.png",
+      "sha256": "946cc70a08075244c4a9b62ab79f50cb6700d8ac0aba07db5fda2216fcfcc1b0",
+      "bytes": 302638,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/425_Deck-Tactic-Space.jpg",
+      "url": "/assets/imported/4ef39df1c2afc206ce7c49e785904d9f477a941dd884b0d34370eac504026ebb.jpg",
+      "sha256": "4ef39df1c2afc206ce7c49e785904d9f477a941dd884b0d34370eac504026ebb",
+      "bytes": 1153659,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/426_resource.png",
+      "url": "/assets/imported/152e6df06a0602269270ad62cb0510e9f2949bc929881c02929a89827d179953.png",
+      "sha256": "152e6df06a0602269270ad62cb0510e9f2949bc929881c02929a89827d179953",
+      "bytes": 306262,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/427_FactionSheet-Combat-Rebel-RotE.png",
+      "url": "/assets/imported/170e42eba9372ceb94a81bae3379f6259495421f23a21eea67c93bd1c54ee2da.png",
+      "sha256": "170e42eba9372ceb94a81bae3379f6259495421f23a21eea67c93bd1c54ee2da",
+      "bytes": 1212866,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/428_FactionSheet-Combat-Rebel.png",
+      "url": "/assets/imported/fc2dce11b15f05072dc69a46e4bfaa4f18864822112acded7621c44a5137303d.png",
+      "sha256": "fc2dce11b15f05072dc69a46e4bfaa4f18864822112acded7621c44a5137303d",
+      "bytes": 276174,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/430_FactionSheet-Combat-Imperial-RotE.png",
+      "url": "/assets/imported/584d55be0173d63d13d61362bc36c11cd72a1bac20eb37905e3d7318d5a7ad30.png",
+      "sha256": "584d55be0173d63d13d61362bc36c11cd72a1bac20eb37905e3d7318d5a7ad30",
+      "bytes": 1542353,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/431_FactionSheet-Combat-Imperial.png",
+      "url": "/assets/imported/8edd03a78d862cc07b52c230e0717ecd1cb9a926004f4b2e3d2a94d93abcf071.png",
+      "sha256": "8edd03a78d862cc07b52c230e0717ecd1cb9a926004f4b2e3d2a94d93abcf071",
+      "bytes": 240892,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/433_boards-swr-v1.0-1.png",
+      "url": "/assets/imported/183e2f259fd82ec30e91ae2d78c0bb6feb8bee6b851906b411bab66b405c4360.png",
+      "sha256": "183e2f259fd82ec30e91ae2d78c0bb6feb8bee6b851906b411bab66b405c4360",
+      "bytes": 1582189,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/434_FactionSheet-1P-Rebel.jpg",
+      "url": "/assets/imported/c19d61299dc8f8d5f4e6eef48206b01e79b7a48a10a6c88a26ef20dc5367d775.jpg",
+      "sha256": "c19d61299dc8f8d5f4e6eef48206b01e79b7a48a10a6c88a26ef20dc5367d775",
+      "bytes": 507914,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/435_FactionSheet-2P-Rebel.jpg",
+      "url": "/assets/imported/b40cfb445a37596112d7e1a908c3539d40b2f7b66d8a008bf03bfa128242da3f.jpg",
+      "sha256": "b40cfb445a37596112d7e1a908c3539d40b2f7b66d8a008bf03bfa128242da3f",
+      "bytes": 504094,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/436_FactionSheet-2P-Rebel-RotE.jpg",
+      "url": "/assets/imported/f02e4ee6c82fade21b414d7b4e9a195ece241697e03e58c78c2574d0807ed78e.jpg",
+      "sha256": "f02e4ee6c82fade21b414d7b4e9a195ece241697e03e58c78c2574d0807ed78e",
+      "bytes": 1126258,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/439_boards-swr-v1.0-2.png",
+      "url": "/assets/imported/60dd4fab9a800234beede82b4beaccb134fe293c1d97f339ba3ed24ba64a7fc5.png",
+      "sha256": "60dd4fab9a800234beede82b4beaccb134fe293c1d97f339ba3ed24ba64a7fc5",
+      "bytes": 1477196,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/440_FactionSheet-1P-Imperial.jpg",
+      "url": "/assets/imported/a4e76d1be814e1fbd0757c04ceab7ddf7c119bef73e7696a40afe90b16bb5f5c.jpg",
+      "sha256": "a4e76d1be814e1fbd0757c04ceab7ddf7c119bef73e7696a40afe90b16bb5f5c",
+      "bytes": 588199,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/441_FactionSheet-2P-Imperial.jpg",
+      "url": "/assets/imported/fdd3d7765ff6f54e5ae444d9f452c9041fb5d9d262cc764d72cbedcbdb8ea5ac.jpg",
+      "sha256": "fdd3d7765ff6f54e5ae444d9f452c9041fb5d9d262cc764d72cbedcbdb8ea5ac",
+      "bytes": 589491,
+      "category": "01_board_and_ui"
+    },
+    {
+      "name": "assets/442_FactionSheet-2P-Imperial-RotE.jpg",
+      "url": "/assets/imported/ac08448fda4e9cc6e24626dd6759d0f4581f974643eb0c9d9948403319f82f3b.jpg",
+      "sha256": "ac08448fda4e9cc6e24626dd6759d0f4581f974643eb0c9d9948403319f82f3b",
+      "bytes": 1282096,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/445_Deck-Objective-RotE-Face.png",
+      "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+      "sha256": "3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01",
+      "bytes": 20893091,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/446_Deck-Objective-RotE-Back.jpg",
+      "url": "/assets/imported/d38ade19ceba38caca752189d25cf459852258bbed1b0660658940365bdb0bd8.jpg",
+      "sha256": "d38ade19ceba38caca752189d25cf459852258bbed1b0660658940365bdb0bd8",
+      "bytes": 1443903,
+      "category": "04_rise_of_empire"
+    },
+    {
+      "name": "assets/449_Deck-Objective-Face.png",
+      "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+      "sha256": "a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead",
+      "bytes": 18362649,
+      "category": "02_base_components"
+    },
+    {
+      "name": "assets/450_Deck-Objective-Back.jpg",
+      "url": "/assets/imported/5baaac85656d4570ebd37e2fdd79ae7a0310bcd8d4860fe64760d089a3407bde.jpg",
+      "sha256": "5baaac85656d4570ebd37e2fdd79ae7a0310bcd8d4860fe64760d089a3407bde",
+      "bytes": 1978447,
+      "category": "02_base_components"
+    }
+  ]
+}

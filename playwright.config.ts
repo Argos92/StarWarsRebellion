@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'tests',testMatch:'e2e.spec.ts',workers:1,timeout:30000,use:{baseURL:'http://localhost:3001',headless:true,launchOptions:{executablePath:process.env.CHROMIUM_PATH??'/usr/bin/chromium',args:['--no-sandbox']},viewport:{width:1440,height:1100}},webServer:{command:'PORT=3001 APP_ORIGIN=http://localhost:3001 DB_PATH=/tmp/rebellion-browser-test.sqlite npm run dev',url:'http://localhost:3001/api/health',reuseExistingServer:false,timeout:30000}});

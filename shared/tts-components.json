@@ -1,0 +1,6214 @@
+{
+  "unitIcons": {
+    "Assault Carrier": "/assets/imported/6cc20b2f2ccb35806cec25a22a3f5c2b02948819050441080e6de95d76a77f39.png",
+    "Corellian Corvette": "/assets/imported/ddf581e2b10bc83a7bf7e4f4b94aedd4820f722d30127f4ca0a4c6e108ece8a7.png",
+    "Nebulon-B Frigate": "/assets/imported/e37b312296ef92a2248a171b57e207df809833f07285c13490b80d6c5560ea75.png",
+    "Mon Calamari Cruiser": "/assets/imported/be3cbbbab6803c4d312e2f96facb7a224c2050e96aee6b105d692fd0c0dadcc3.png",
+    "Star Destroyer": "/assets/imported/91e65c7a87d7f957f900f580b25fa59c9182544039683f82a84b6e50aa3fcea9.png",
+    "Rebel Transport": "/assets/imported/20a3070693bf8e87b0ecced54b68e11ac6fcb6772db916b8db5db57e9b214873.png",
+    "TIE Fighter": "/assets/imported/797a80f05cd2af5eb54541e9b38bef618492f27185172f2011ffd6294edcfe97.png",
+    "TIE Striker": "/assets/imported/2c3724c6718327dd90a2fafd1530ccddda5275d0be0da4b917f7fa040483a8f5.png",
+    "U-Wing": "/assets/imported/7bf8236ca3009ab2f193e455128fccc2dcd6af86cdb678508d40eadd7fc6253f.png",
+    "X-Wing": "/assets/imported/d443005d33cf89977e8ddfb4d782599431f7d6b309cf8133302b14e54c5a5278.png",
+    "Y-Wing": "/assets/imported/7d48f19ad07806659b9fab075b5731c017efbe23ad61f504179f53e90565d52a.png",
+    "Airspeeder": "/assets/imported/5bf945898a73d8c755183ad904c106748fe0e660184e49bf6e77c956f82135e8.png",
+    "AT-ST": "/assets/imported/b1e8e8c88ca0620c22ff7ffd8765e7e16770907a6e275816d8916ac1a73b910d.png",
+    "Golan Arms Turret": "/assets/imported/688b9259d1540c0bb9351b8f441421b8dbb240ea2a91b060fb59219556361d4f.png",
+    "Shield Bunker": "/assets/imported/c1c9f4a68092bef54b19ff7e967e53a470e11a704938925408565ea222d34c0d.png",
+    "AT-AT": "/assets/imported/b2405d5167a099cfd57b15d51382345fdb7ca5e1923ea53e7854bc74c76150ab.png",
+    "Ion Cannon": "/assets/imported/3f130c99c42e5ce04fa0f96e0cd8f72a103721431a15e43f017e409da7a5ba3b.png",
+    "Shield Generator": "/assets/imported/c6c3a5f48aa8903e96806e98bad19e0c2302ba6ea6a2e70fc390d6a01f30cbbf.png",
+    "Assault Tank": "/assets/imported/f75a8fa7aaa27210bd04ae9c6891bd513cd41cd4b70a6ca8ee8230553fc0a8a1.png",
+    "Rebel Trooper": "/assets/imported/4293f06d69a6214195a0301ad411384cdd7ed1b703ab66e3e08d93699ba12206.png",
+    "Rebel Vanguard": "/assets/imported/215a9b0046f57287f2ef81d6f7f5191763bb09d563c7a33d4a6959457870d26d.png",
+    "Stormtrooper": "/assets/imported/d2668a78ebd9bcbf7a8696f601f3748cdf7b310ad63d2ec1c7dac0c5418ce9a3.png"
+  },
+  "version": 1,
+  "cards": [
+    {
+      "id": "86e07b",
+      "title": "TRACK THEM",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 1,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "86c880",
+      "title": "EARLY PROMOTION",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 0,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "ec9981",
+      "title": "IT IS YOUR DESTINY",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "63b040",
+      "title": "ACCORDING TO MY DESIGN",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "207b73",
+      "title": "MORE DANGEROUS THAN YOU REALIZE",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "cbf40b",
+      "title": "BRILLIANT ADMINISTRATOR",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "628556",
+      "title": "REBEL EXTREMIST",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 9,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "489f0d",
+      "title": "HUMAN-CYBORG RELATIONS",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "625f0d",
+      "title": "START THE EVACUATION",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "6b8577",
+      "title": "REBEL PLANNING",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "be2ac2",
+      "title": "FALSE ORDERS",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 8,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "e00ff3",
+      "title": "OUR MOST DESPERATE HOUR",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "b5646e",
+      "title": "RESOURCEFUL ASTROMECH",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "60f945",
+      "title": "TEMPORARY ALLIANCE",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Starting",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "d4530c",
+      "title": "SON OF SKYWALKER",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "479cf4",
+      "title": "INDEPENDENT OPERATION",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 14,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "dce05c",
+      "title": "NOBLE SACRIFICE",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 15,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "0c5dad",
+      "title": "POINT-BLANK ASSAULT",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 11,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "6f5f07",
+      "title": "ONE IN A MILLION",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 8,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "167e73",
+      "title": "WOOKIEE GUARDIAN",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 13,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "cee994",
+      "title": "BAZE'S LOYALTY",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 11,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "12f816",
+      "title": "HE MEANS WELL",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 12,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "05c870",
+      "title": "AN OLD FRIEND",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 10,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "94364b",
+      "title": "SON OF SKYWALKER",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 10,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "070b63",
+      "title": "THE MILLENNIUM FALCON",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 12,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "0b3214",
+      "title": "UNDER THE RADAR",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 15,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "8164a9",
+      "title": "IT'S A TRAP",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 9,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "68e7a3",
+      "title": "UNDERCOVER",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 16,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "17b5a5",
+      "title": "TARGET THE STAR DESTROYERS",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "75a6f4",
+      "title": "SOMETHING TO FIGHT FOR",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 13,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "b6a90f",
+      "title": "TRUST IN THE FORCE",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 14,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "bb4c89",
+      "title": "AMBUSH",
+      "kind": "Действие",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/091_Deck-Action-Rebel-Face.png",
+        "url": "/assets/imported/f7ff7dfcb9310e7095d8726164043169bc0aa6f0a5364019ceec9d088b8108c7.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 17,
+        "aspect": 0.646465
+      }
+    },
+    {
+      "id": "e47cde",
+      "title": "GOOD INTEL",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 15,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "dbfcb2",
+      "title": "CATCH THEM BY SURPRISE",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 10,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "a035b1",
+      "title": "AMBITIONS OF POWER",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 2,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "c2e07b",
+      "title": "SCOUTING MISSION",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 13,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "4b639e",
+      "title": "POST BOUNTY",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 6,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "fe7d45",
+      "title": "READY FOR ACTION",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 9,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "103655",
+      "title": "KEEP THEM FROM ESCAPING",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 8,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "1312c6",
+      "title": "GOOD INTEL",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 4,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "d93d63",
+      "title": "LOCAL RUMORS",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 14,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "b7a91d",
+      "title": "PUBLIC SUPPORT",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "bfb5b8",
+      "title": "SWEEP THE AREA",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 3,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "5d9543",
+      "title": "SECRET FACILITY",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 7,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "fea373",
+      "title": "LORD VADER'S ORDERS",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "ActionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/087_Deck-Action-RotE-Face.png",
+        "url": "/assets/imported/ce1689bbd9e089731a4bdf8a23af105fee9c361e2ac9a699178f505b59c46098.png",
+        "columns": 6,
+        "rows": 3,
+        "index": 5,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "6db9fb",
+      "title": "TARGET THE GENERATOR",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "2e8c79",
+      "title": "BOBA FETT? WHERE?",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "720b03",
+      "title": "BLINDSIDE",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "6ea874",
+      "title": "FULLY OPERATIONAL",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 11,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "ecd1d6",
+      "title": "PROCEEDING AS PLANNED",
+      "kind": "Действие",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ActionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/089_Deck-Action-Imperial-Face.png",
+        "url": "/assets/imported/e7b1f2645c77ede08e87783e21c9dcd44e2a31fc94043dc81d8b0bbb112d8913.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 12,
+        "aspect": 0.653061
+      }
+    },
+    {
+      "id": "44ca46",
+      "title": "SULLUST",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 14,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "663ed4",
+      "title": "MYGEETO",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 29,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "62d8ef",
+      "title": "UTAPAU",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 27,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "b1e79f",
+      "title": "CORELLIA",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 12,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "00e214",
+      "title": "MANDALORE",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 15,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "30e9dc",
+      "title": "RODIA",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 17,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "ac0310",
+      "title": "RYLOTH",
+      "kind": "Зонд",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 18,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "be6849",
+      "title": "BOTHAWUI",
+      "kind": "Зонд",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 19,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "6c8640",
+      "title": "YAVIN",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 3,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "59eb47",
+      "title": "BESPIN",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 8,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "1c30e5",
+      "title": "MALASTARE",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 2,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "c74399",
+      "title": "FELUCIA",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 22,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "ba148b",
+      "title": "MON CALAMARI",
+      "kind": "Зонд",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 5,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "c4d1eb",
+      "title": "ENDOR",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 10,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "2643a6",
+      "title": "KESSEL",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 21,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "134446",
+      "title": "KASHYYYK",
+      "kind": "Зонд",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 13,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "c33e41",
+      "title": "TOYDARIA",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 23,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "5bc7f3",
+      "title": "NABOO",
+      "kind": "Зонд",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 11,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "5097f7",
+      "title": "ORD MANTELL",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 28,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "182b81",
+      "title": "CATO NEIMOIDIA",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 9,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "f00b4a",
+      "title": "GEONOSIS",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 24,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "31ea4c",
+      "title": "DAGOBAH",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 25,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "5d326b",
+      "title": "TATOOINE",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 26,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "bcbb03",
+      "title": "ILUM",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 30,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "65337c",
+      "title": "NAL HUTTA",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 4,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "82c0e8",
+      "title": "HOTH",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 7,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "8f55f7",
+      "title": "ALDERAAN",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 6,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "57c8ec",
+      "title": "SALEUCAMI",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 16,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "c6ad8e",
+      "title": "DANTOOINE",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 1,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "ce387a",
+      "title": "DATHOMIR",
+      "kind": "Зонд",
+      "seat": null,
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 0,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "c10fd0",
+      "title": "MUSTAFAR",
+      "kind": "Зонд",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "ProbeCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/093_resource.jpg",
+        "url": "/assets/imported/541ba41cbaef3ae8cf5a8724710e833e2c63e43f4e6f4ebe331b26e03467e4df.jpg",
+        "columns": 10,
+        "rows": 4,
+        "index": 20,
+        "aspect": 0.642222
+      }
+    },
+    {
+      "id": "04b257",
+      "title": "SECRET WEAPONS RESEARCH",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 16,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "5aedf9",
+      "title": "MAKE AN EXAMPLE",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Jabba the Hutt",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 4,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "cf4b3b",
+      "title": "ADDRESS DELAYS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 17,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "cd7912",
+      "title": "DEPLOYMENT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 14,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "8bdb8d",
+      "title": "COLLECT BOUNTY",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Boba",
+        " Fett"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 34,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "1f39fb",
+      "title": "STOLEN INTEL",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 22,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "48eb7d",
+      "title": "STOLEN INTEL",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 23,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "1e2f1c",
+      "title": "EXPLOIT WEAKNESS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 16,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "2d38c5",
+      "title": "SUBVERSION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 9,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "021647",
+      "title": "DRAW THEM OUT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Krennic's Finest",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 2,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "ecf5a8",
+      "title": "SUBVERSION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 10,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "3ca4ee",
+      "title": "INTERROGATION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 21,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "2ada9a",
+      "title": "TRADE NEGOTIATIONS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 26,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "4e8c18",
+      "title": "SECRET WEAPONS RESEARCH",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 14,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "04d179",
+      "title": "BREAK THEIR WILL",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 0,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "12da49",
+      "title": "IMPERIAL MIGHT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 19,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "fef6e1",
+      "title": "CAPTURE REBEL OPERATIVE",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 11,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "a57d05",
+      "title": "INTERROGATION DROID",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Colonel Yularen"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 36,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "a28553",
+      "title": "IMPERIAL MIGHT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 18,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "94d049",
+      "title": "FEAR WILL KEEP THEM IN LINE",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Grand Moff Tarkin"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 32,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "ef3530",
+      "title": "RESEARCH AND DEVELOPMENT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 15,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "d28065",
+      "title": "RETRIEVE THE PLANS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Darth Vader"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 29,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "a0adae",
+      "title": "CARBON FREEZING",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 23,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "2425ab",
+      "title": "INTERCEPT TRANSMISSION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 19,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "ace7ee",
+      "title": "DEPLOYMENT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 15,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "0292d5",
+      "title": "HUNT THEM DOWN",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Soontir Fel"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 28,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "057a18",
+      "title": "MESSAGE FROM HIGH COMMAND",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 5,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "5d296d",
+      "title": "RULE BY FEAR",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 12,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "64df07",
+      "title": "INTERCEPT TRANSMISSION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 18,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "042be2",
+      "title": "ADDRESS DELAYS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 24,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "45c4b6",
+      "title": "DOUBLE OUR EFFORTS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Moff Jerjerrod"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 31,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "9a0538",
+      "title": "PLANETARY CONQUEST",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:General Veers"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 35,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "6c4944",
+      "title": "PROBE DROID INITIATIVE",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Admiral Ozzel"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 30,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "82410d",
+      "title": "PROMOTION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 6,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "a2a2f4",
+      "title": "EXPLOIT WEAKNESS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 17,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "3437dc",
+      "title": "GATHER INTEL",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 13,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "ebce86",
+      "title": "HIRE MERCENARIES",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 3,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "3ed67f",
+      "title": "INTERROGATION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 22,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "713f94",
+      "title": "LURE OF THE DARK SIDE",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Emperor Palpatine"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 27,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "2c6232",
+      "title": "WE'RE THE BAIT",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 11,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "473e6d",
+      "title": "HOMING BEACON",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 20,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "9620f8",
+      "title": "TRADE NEGOTIATIONS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 25,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "45b3d2",
+      "title": "DISCREDIT REBELLION",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Admiral Motti",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 1,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "560d16",
+      "title": "DISPLAY OF POWER",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 33,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "6a41d6",
+      "title": "DETAINED",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:General Tagge"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 37,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "4aeee3",
+      "title": "IMPERIAL PROPAGANDA",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Janus Greejatus"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 38,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "f6ce16",
+      "title": "SECURE THE PLANS",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Director Krennic",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 7,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "f6dee8",
+      "title": "LONG-RANGE PROBE",
+      "kind": "Задание",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Leader:Admiral Piett"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 3,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "833e60",
+      "title": "SUPERLASER ONLINE",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 1,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "77ae66",
+      "title": "CONSTRUCT FACTORY",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 9,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "395ad2",
+      "title": "SINGLE REACTOR IGNITION",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 8,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "e93f9c",
+      "title": "SUPERLASER ONLINE",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 2,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "7c50ed",
+      "title": "INTERDICTOR DEVELOPMENT",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 21,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "f72109",
+      "title": "SUPERLASER ONLINE",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 0,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "050563",
+      "title": "CONSTRUCT FACTORY",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 6,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "6cde0c",
+      "title": "CONSTRUCT SUPER STAR DESTROYER",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 5,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "a3d226",
+      "title": "INTERDICTOR DEVELOPMENT",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 20,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "28567b",
+      "title": "CONSTRUCT SUPER STAR DESTROYER",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 12,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "0edb86",
+      "title": "CONSTRUCT SUPER STAR DESTROYER",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 4,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "0c05a1",
+      "title": "CONSTRUCT DEATH STAR",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 10,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "f3f082",
+      "title": "CONSTRUCT SUPER STAR DESTROYER",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/099_Deck-Mission-Imperial-RotE-Face.png",
+        "url": "/assets/imported/fa982f5f59a6f8f6f59ddc2e275d088b4471eca64c0a7c1060f7b7c5e99fa0d1.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 13,
+        "aspect": 0.645378
+      }
+    },
+    {
+      "id": "bd2b3f",
+      "title": "OVERSEE PROJECT",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 8,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "1660d1",
+      "title": "OVERSEE PROJECT",
+      "kind": "Проект",
+      "seat": "empire",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Imperial",
+        "Project"
+      ],
+      "art": {
+        "asset": "assets/097_Deck-Mission-Imperial-Face.png",
+        "url": "/assets/imported/2d1e1c46bb2ebec0792124179c6bf82fb9621c5e3ed7c0ec5d0397366a7e72ba.png",
+        "columns": 10,
+        "rows": 4,
+        "index": 7,
+        "aspect": 0.645243
+      }
+    },
+    {
+      "id": "52d209",
+      "title": "HEIST",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Jyn Erso",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "f61526",
+      "title": "REGIONAL AID",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "293610",
+      "title": "AGGRESSIVE NEGOTIATIONS",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Chirrut Imwe",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "680a7d",
+      "title": "INCITE REBELLION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 18,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "e76da6",
+      "title": "SAFE HAVEN",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 18,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "cdd45b",
+      "title": "PROMOTION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "70c27f",
+      "title": "BEHIND ENEMY LINES",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 14,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "6d005d",
+      "title": "HIDDEN FLEET",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 13,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "2bf786",
+      "title": "DARING RESCUE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 21,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "8149e1",
+      "title": "RAPID MOBILIZATION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 17,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "ffe68c",
+      "title": "SUBVERSION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 10,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "aaf477",
+      "title": "INFILTRATION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 11,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "1f8ad4",
+      "title": "PLANT FALSE LEAD",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 12,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "9b105a",
+      "title": "RECONNAISSANCE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 17,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "6a829b",
+      "title": "HIDDEN FLEET",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 15,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "d23c4d",
+      "title": "PUBLIC UPRISING",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 16,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "563611",
+      "title": "FOR THE GREATER GOOD",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Obi-Wan Kenobi"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 4,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "4d09f7",
+      "title": "PREPARE FOR BATTLE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Saw Gerrera",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "526b68",
+      "title": "ASSAULT",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 13,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "c420c9",
+      "title": "RECONNAISSANCE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 16,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "6d76c1",
+      "title": "SAFE HAVEN",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 19,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "1e41a9",
+      "title": "CONTINGENCY PLAN",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Lando Calrissian"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 3,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "cf5146",
+      "title": "ESTABLISH TRADE RELATIONS",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Mon Mothma"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 6,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "4f6165",
+      "title": "BUILD ALLIANCE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 9,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "654b40",
+      "title": "SABOTAGE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Starting",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 8,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "832ee0",
+      "title": "ASSAULT",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "Duplicate",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 12,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "9f8b4b",
+      "title": "SUPPORT OF THE MON CALAMARI",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Admiral Ackbar"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 2,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "6158de",
+      "title": "LEAD THE STRIKE TEAM",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Han Solo"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 0,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "f63eb6",
+      "title": "CRITICAL RESCUE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "bda164",
+      "title": "DEMOLITION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 22,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "ae6af9",
+      "title": "HIT AND RUN",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 23,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "f54d9e",
+      "title": "INCITE REBELLION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 26,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "4b202f",
+      "title": "SEEK YODA",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Luke Skywalker"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 5,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "33fd24",
+      "title": "SUBVERSION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 11,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "954370",
+      "title": "STOLEN PLANS",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Princess Leia"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 25,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "1e8fd5",
+      "title": "SECRET MISSION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Cassian Andor",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 9,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "3acc29",
+      "title": "HIT AND RUN",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 24,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "4cd6d6",
+      "title": "ROGUE SQUADRON RAID",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Wedge Antilles"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 8,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "7c9df6",
+      "title": "MISDIRECTION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:General Madine"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 7,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "7dd456",
+      "title": "MY ONLY HOPE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "6ecd4b",
+      "title": "SABOTAGE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Starting"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 10,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "498f34",
+      "title": "DARING RESCUE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 20,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "3473cf",
+      "title": "COVERT OPERATION",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 19,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "96abe7",
+      "title": "BEHIND ENEMY LINES",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 15,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "a37b0b",
+      "title": "BASE DEFENSE",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:General Rieekan"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 27,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "bab0d7",
+      "title": "PLAN THE ASSAULT",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Jan Dodonna"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 28,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "319f05",
+      "title": "WOOKIEE UPRISING",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Leader:Chewbacca"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 1,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "491fd6",
+      "title": "PLANT EXPLOSIVES",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "VaderIcon",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/105_Deck-Mission-Rebel-RotE-Face.png",
+        "url": "/assets/imported/5a664c60bc09dd0377c279a95a646e8814737cd3f700e467c68f55a3d3b03f50.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.644836
+      }
+    },
+    {
+      "id": "390fc9",
+      "title": "HIDDEN FLEET",
+      "kind": "Задание",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "MissionCard",
+        "Rebel",
+        "Duplicate"
+      ],
+      "art": {
+        "asset": "assets/107_Deck-Mission-Rebel-Face.png",
+        "url": "/assets/imported/ffea57744c84f7e4e5db57b1b8119e20312c218bde02f677063005f159c5927b.png",
+        "columns": 10,
+        "rows": 3,
+        "index": 14,
+        "aspect": 0.644295
+      }
+    },
+    {
+      "id": "7eecf6",
+      "title": "Tow Cables",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "e3c44c",
+      "title": "Take Cover",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "343bc4",
+      "title": "Planetary Shield",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "715e03",
+      "title": "Take It Down",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "71fec9",
+      "title": "Escape Plan",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "dc9d90",
+      "title": "Rogue One",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "250d69",
+      "title": "Confrontation",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "9d21a7",
+      "title": "Hold Them Back",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/320_Deck-AdvancedTactic-Ground-Rebel-Face.png",
+        "url": "/assets/imported/a4546cc0a8bf0d80827b9e6690c97baeafa876bc3125f0f85a0a3492040aa0c8.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "b457b8",
+      "title": "Bombing Run",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "4b9ed5",
+      "title": "Escort",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "234649",
+      "title": "Draw Their Fire",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "4c6260",
+      "title": "Rogue Squadron Support",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "1c58f6",
+      "title": "Ion Blast",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "0034ea",
+      "title": "Deployment",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "d50f8d",
+      "title": "Fleet Logistics",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "af34a7",
+      "title": "Outrun Them",
+      "kind": "Тактика",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/322_Deck-AdvancedTactic-Space-Rebel-Face.png",
+        "url": "/assets/imported/44f8dc0f8774543ddc55094a2071238f710c8b752f7309af29aa0075c907d911.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "8d35e7",
+      "title": "Armored Patrol",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "72370c",
+      "title": "Imposing Presence",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "142f84",
+      "title": "Overrun",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "3c4b29",
+      "title": "Bombardment",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "4d9bd4",
+      "title": "Target the Generator",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "1779f8",
+      "title": "Air Superiority",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "4d02ff",
+      "title": "Armored Position",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "1d1dbf",
+      "title": "Support of the 501st",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Ground",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/324_Deck-AdvancedTactic-Ground-Imperial-Face.png",
+        "url": "/assets/imported/8507f275f1a365645bc37ad3671bd1cbb11f847779d21aad08e8fa91c39c11fb.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "f8619c",
+      "title": "Overwhelming Presence",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "4a1bb3",
+      "title": "Swarm Tactics",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "5cca67",
+      "title": "Superlaser Blast",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "b35810",
+      "title": "Energy Shield",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "a39609",
+      "title": "Tractor Beam",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "75b4ce",
+      "title": "Reinforcements",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "064bca",
+      "title": "Entrapment",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "a739b5",
+      "title": "Intercept",
+      "kind": "Тактика",
+      "seat": "empire",
+      "expansion": "RotE",
+      "tags": [
+        "AdvancedTacticCard",
+        "Space",
+        "Imperial",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/326_Deck-AdvancedTactic-Space-Imperial-Face.png",
+        "url": "/assets/imported/b597e07d6eb9908d786384cd6865afb6340d59aee9157b09c4252eeb7372f397.png",
+        "columns": 5,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.651192
+      }
+    },
+    {
+      "id": "2be208",
+      "title": "The Long War",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "01555e",
+      "title": "Threaten the Core",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "c148fa",
+      "title": "Decisive Victory",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "95ae5d",
+      "title": "Support of the Hutts",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "a60260",
+      "title": "Defend the People",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "21c198",
+      "title": "Regional Support",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 3,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "a93611",
+      "title": "Rebel Assault",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 0,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "270862",
+      "title": "Defensive Position",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 2,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "bd0de1",
+      "title": "Cut Supply Lines",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 4,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "fbba24",
+      "title": "Crippling Blow",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "I",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 1,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "00c111",
+      "title": "Raid Outposts",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "-",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 8,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "bed3a3",
+      "title": "Heart of the Empire",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "2",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 9,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "ce2f1f",
+      "title": "Seize Control",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "32566f",
+      "title": "Liberation",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 6,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "23eb47",
+      "title": "Death Star Plans",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "2",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "6222de",
+      "title": "Rebel Cell",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "-",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 5,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "aa13d2",
+      "title": "Popular Support",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 8,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "9037fb",
+      "title": "Leave No One Behind",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "096b41",
+      "title": "A Time For Peace",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "II",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 7,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "dd38d5",
+      "title": "Major Victory",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 10,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "4c7108",
+      "title": "Death Star Plans",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "2",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 11,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "009abb",
+      "title": "Show No Fear",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "-",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 9,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "f117a4",
+      "title": "Uprising",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "2",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 11,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "5b113c",
+      "title": "Return of the Jedi",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "2",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 13,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "00555b",
+      "title": "Establish Outposts",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "1",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 14,
+        "aspect": 0.645649
+      }
+    },
+    {
+      "id": "1f6cab",
+      "title": "Raid Imperial Factory",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "RotE",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "1",
+        "Rebel",
+        "RotE"
+      ],
+      "art": {
+        "asset": "assets/445_Deck-Objective-RotE-Face.png",
+        "url": "/assets/imported/3ae212e777cbe20da19e9525dcb2770ab54b1a747e3b712fe42f2e2f54bb5f01.png",
+        "columns": 7,
+        "rows": 2,
+        "index": 10,
+        "aspect": 0.64443
+      }
+    },
+    {
+      "id": "2b4ba5",
+      "title": "Inspire Sympathy",
+      "kind": "Цель",
+      "seat": "rebels",
+      "expansion": "Base",
+      "tags": [
+        "ObjectiveCard",
+        "III",
+        "*",
+        "Rebel"
+      ],
+      "art": {
+        "asset": "assets/449_Deck-Objective-Face.png",
+        "url": "/assets/imported/a4f1c7338c6b9380415233de5b50cf8adfe7db2194cd8a286a9e750ad32e8ead.png",
+        "columns": 10,
+        "rows": 2,
+        "index": 12,
+        "aspect": 0.645649
+      }
+    }
+  ],
+  "systems": [
+    {
+      "name": "CORUSCANT",
+      "id": "coruscant",
+      "kind": "Populous",
+      "region": 1,
+      "x": 55.864,
+      "y": 93.864,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "ALDERAAN",
+      "id": "alderaan",
+      "kind": "Populous",
+      "region": 1,
+      "x": 43.136,
+      "y": 81.318,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "CATO NEIMOIDIA",
+      "id": "catoneimoidia",
+      "kind": "Populous",
+      "region": 1,
+      "x": 59.364,
+      "y": 70.682,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "BT",
+          "OC"
+        ]
+      }
+    },
+    {
+      "name": "CORELLIA",
+      "id": "corellia",
+      "kind": "Populous",
+      "region": 1,
+      "x": 68.205,
+      "y": 90.909,
+      "build": {
+        "queue": 3,
+        "icons": [
+          "BT",
+          "BS"
+        ]
+      }
+    },
+    {
+      "name": "DANTOOINE",
+      "id": "dantooine",
+      "kind": "Remote",
+      "region": 2,
+      "x": 10.091,
+      "y": 68.091,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "MYGEETO",
+      "id": "mygeeto",
+      "kind": "Populous",
+      "region": 2,
+      "x": 18.114,
+      "y": 80.591,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "BT",
+          "OS"
+        ]
+      }
+    },
+    {
+      "name": "ORD MANTELL",
+      "id": "ordmantell",
+      "kind": "Populous",
+      "region": 2,
+      "x": 32.841,
+      "y": 85.045,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "BC",
+          "OC"
+        ]
+      }
+    },
+    {
+      "name": "ILUM",
+      "id": "ilum",
+      "kind": "Remote",
+      "region": 2,
+      "x": 24.432,
+      "y": 92.864,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "DATHOMIR",
+      "id": "dathomir",
+      "kind": "Remote",
+      "region": 3,
+      "x": 23.932,
+      "y": 62.591,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "MANDALORE",
+      "id": "mandalore",
+      "kind": "Populous",
+      "region": 3,
+      "x": 35.909,
+      "y": 68.409,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT",
+          "BT"
+        ]
+      }
+    },
+    {
+      "name": "KASHYYYK",
+      "id": "kashyyyk",
+      "kind": "Populous",
+      "region": 3,
+      "x": 44.545,
+      "y": 59.182,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT",
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "MALASTARE",
+      "id": "malastare",
+      "kind": "Populous",
+      "region": 3,
+      "x": 56.682,
+      "y": 54.727,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "YAVIN",
+      "id": "yavin",
+      "kind": "Remote",
+      "region": 4,
+      "x": 13.568,
+      "y": 43.318,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "FELUCIA",
+      "id": "felucia",
+      "kind": "Populous",
+      "region": 4,
+      "x": 21.75,
+      "y": 33.909,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "SALEUCAMI",
+      "id": "saleucami",
+      "kind": "Populous",
+      "region": 4,
+      "x": 31.568,
+      "y": 32.636,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OC"
+        ]
+      }
+    },
+    {
+      "name": "MON CALAMARI",
+      "id": "moncalamari",
+      "kind": "Populous",
+      "region": 4,
+      "x": 16.909,
+      "y": 13.636,
+      "build": {
+        "queue": 3,
+        "icons": [
+          "BT",
+          "BS"
+        ]
+      }
+    },
+    {
+      "name": "KESSEL",
+      "id": "kessel",
+      "kind": "Populous",
+      "region": 5,
+      "x": 33.909,
+      "y": 13.273,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "NAL HUTTA",
+      "id": "nalhutta",
+      "kind": "Populous",
+      "region": 5,
+      "x": 44.591,
+      "y": 15.5,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT",
+          "BT"
+        ]
+      }
+    },
+    {
+      "name": "TOYDARIA",
+      "id": "toydaria",
+      "kind": "Populous",
+      "region": 5,
+      "x": 41.568,
+      "y": 36.136,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "BC"
+        ]
+      }
+    },
+    {
+      "name": "BOTHAWUI",
+      "id": "bothawui",
+      "kind": "Populous",
+      "region": 5,
+      "x": 55.682,
+      "y": 22.773,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OC"
+        ]
+      }
+    },
+    {
+      "name": "TATOOINE",
+      "id": "tatooine",
+      "kind": "Remote",
+      "region": 6,
+      "x": 69.818,
+      "y": 7.591,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "RODIA",
+      "id": "rodia",
+      "kind": "Populous",
+      "region": 6,
+      "x": 64.182,
+      "y": 30.955,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "RYLOTH",
+      "id": "ryloth",
+      "kind": "Populous",
+      "region": 6,
+      "x": 87.773,
+      "y": 9.455,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT"
+        ]
+      }
+    },
+    {
+      "name": "GEONOSIS",
+      "id": "geonosis",
+      "kind": "Populous",
+      "region": 6,
+      "x": 80.455,
+      "y": 24.727,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "BT",
+          "OS"
+        ]
+      }
+    },
+    {
+      "name": "UTAPAU",
+      "id": "utapau",
+      "kind": "Populous",
+      "region": 7,
+      "x": 91.659,
+      "y": 36.227,
+      "build": {
+        "queue": 3,
+        "icons": [
+          "BC",
+          "BS"
+        ]
+      }
+    },
+    {
+      "name": "DAGOBAH",
+      "id": "dagobah",
+      "kind": "Remote",
+      "region": 7,
+      "x": 80.159,
+      "y": 55.909,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "SULLUST",
+      "id": "sullust",
+      "kind": "Populous",
+      "region": 7,
+      "x": 72.182,
+      "y": 69.773,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "OT",
+          "OS"
+        ]
+      }
+    },
+    {
+      "name": "NABOO",
+      "id": "naboo",
+      "kind": "Populous",
+      "region": 7,
+      "x": 71.727,
+      "y": 44.727,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OT",
+          "BT"
+        ]
+      }
+    },
+    {
+      "name": "MUSTAFAR",
+      "id": "mustafar",
+      "kind": "Populous",
+      "region": 8,
+      "x": 90.545,
+      "y": 58.727,
+      "build": {
+        "queue": 2,
+        "icons": [
+          "BT",
+          "BC"
+        ]
+      }
+    },
+    {
+      "name": "BESPIN",
+      "id": "bespin",
+      "kind": "Populous",
+      "region": 8,
+      "x": 84.5,
+      "y": 77.682,
+      "build": {
+        "queue": 1,
+        "icons": [
+          "OC"
+        ]
+      }
+    },
+    {
+      "name": "HOTH",
+      "id": "hoth",
+      "kind": "Remote",
+      "region": 8,
+      "x": 94.091,
+      "y": 75.273,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    },
+    {
+      "name": "ENDOR",
+      "id": "endor",
+      "kind": "Remote",
+      "region": 8,
+      "x": 84.341,
+      "y": 93.364,
+      "build": {
+        "queue": 0,
+        "icons": []
+      }
+    }
+  ],
+  "adjacency": {
+    "CORUSCANT": [
+      "ALDERAAN",
+      "CORELLIA",
+      "ORD MANTELL"
+    ],
+    "ALDERAAN": [
+      "CATO NEIMOIDIA",
+      "CORELLIA",
+      "CORUSCANT",
+      "MANDALORE",
+      "KASHYYYK",
+      "ORD MANTELL"
+    ],
+    "CATO NEIMOIDIA": [
+      "ALDERAAN",
+      "CORELLIA",
+      "MALASTARE",
+      "KASHYYYK",
+      "SULLUST"
+    ],
+    "CORELLIA": [
+      "ALDERAAN",
+      "CATO NEIMOIDIA",
+      "CORUSCANT",
+      "SULLUST"
+    ],
+    "DANTOOINE": [
+      "DATHOMIR",
+      "MYGEETO"
+    ],
+    "MYGEETO": [
+      "DANTOOINE",
+      "DATHOMIR",
+      "ILUM",
+      "MANDALORE",
+      "ORD MANTELL"
+    ],
+    "ORD MANTELL": [
+      "ALDERAAN",
+      "CORUSCANT",
+      "ILUM",
+      "MANDALORE",
+      "MYGEETO"
+    ],
+    "ILUM": [
+      "MYGEETO",
+      "ILUM"
+    ],
+    "DATHOMIR": [
+      "DANTOOINE",
+      "MANDALORE",
+      "MYGEETO",
+      "YAVIN"
+    ],
+    "MANDALORE": [
+      "ALDERAAN",
+      "DATHOMIR",
+      "FELUCIA",
+      "MYGEETO",
+      "KASHYYYK",
+      "ORD MANTELL",
+      "SALEUCAMI"
+    ],
+    "KASHYYYK": [
+      "ALDERAAN",
+      "CATO NEIMOIDIA",
+      "MALASTARE",
+      "MANDALORE",
+      "SALEUCAMI",
+      "TOYDARIA"
+    ],
+    "MALASTARE": [
+      "BOTHAWUI",
+      "CATO NEIMOIDIA",
+      "NABOO",
+      "KASHYYYK",
+      "RODIA",
+      "SULLUST",
+      "TOYDARIA"
+    ],
+    "YAVIN": [
+      "DATHOMIR",
+      "FELUCIA",
+      "MANDALORE"
+    ],
+    "FELUCIA": [
+      "MANDALORE",
+      "MON CALAMARI",
+      "SALEUCAMI",
+      "YAVIN"
+    ],
+    "SALEUCAMI": [
+      "FELUCIA",
+      "KESSEL",
+      "KASHYYYK",
+      "MANDALORE",
+      "MON CALAMARI",
+      "TOYDARIA"
+    ],
+    "MON CALAMARI": [
+      "FELUCIA",
+      "SALEUCAMI"
+    ],
+    "KESSEL": [
+      "NAL HUTTA",
+      "SALEUCAMI",
+      "TOYDARIA"
+    ],
+    "NAL HUTTA": [
+      "BOTHAWUI",
+      "KESSEL",
+      "TOYDARIA"
+    ],
+    "TOYDARIA": [
+      "BOTHAWUI",
+      "MALASTARE",
+      "NAL HUTTA",
+      "KASHYYYK",
+      "KESSEL",
+      "SALEUCAMI"
+    ],
+    "BOTHAWUI": [
+      "MALASTARE",
+      "NAL HUTTA",
+      "RODIA",
+      "TATOOINE",
+      "TOYDARIA"
+    ],
+    "TATOOINE": [
+      "BOTHAWUI",
+      "GEONOSIS",
+      "RODIA",
+      "RYLOTH"
+    ],
+    "RODIA": [
+      "BOTHAWUI",
+      "GEONOSIS",
+      "MALASTARE",
+      "NABOO",
+      "TATOOINE"
+    ],
+    "RYLOTH": [
+      "GEONOSIS",
+      "TATOOINE"
+    ],
+    "GEONOSIS": [
+      "NABOO",
+      "RODIA",
+      "RYLOTH",
+      "TATOOINE",
+      "UTAPAU"
+    ],
+    "UTAPAU": [
+      "DAGOBAH",
+      "GEONOSIS",
+      "NABOO"
+    ],
+    "DAGOBAH": [
+      "NABOO",
+      "MUSTAFAR",
+      "SULLUST",
+      "UTAPAU"
+    ],
+    "SULLUST": [
+      "BESPIN",
+      "CATO NEIMOIDIA",
+      "CORELLIA",
+      "DAGOBAH",
+      "MALASTARE",
+      "MUSTAFAR",
+      "NABOO"
+    ],
+    "NABOO": [
+      "DAGOBAH",
+      "GEONOSIS",
+      "MALASTARE",
+      "RODIA",
+      "SULLUST",
+      "UTAPAU"
+    ],
+    "MUSTAFAR": [
+      "BESPIN",
+      "DAGOBAH",
+      "HOTH",
+      "SULLUST"
+    ],
+    "BESPIN": [
+      "ENDOR",
+      "HOTH",
+      "MUSTAFAR",
+      "SULLUST"
+    ],
+    "HOTH": [
+      "BESPIN",
+      "ENDOR",
+      "MUSTAFAR"
+    ],
+    "ENDOR": [
+      "BESPIN",
+      "HOTH"
+    ]
+  },
+  "units": [
+    {
+      "name": "Stormtrooper",
+      "Max": 30,
+      "Faction": "Imperial",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "OT",
+      "Box": "Base"
+    },
+    {
+      "name": "Assault Tank",
+      "Max": 6,
+      "Faction": "Imperial",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 1,
+      "Health": 1,
+      "HealthColor": "Red",
+      "Build": "OT",
+      "Box": "RotE"
+    },
+    {
+      "name": "AT-ST",
+      "Max": 10,
+      "Faction": "Imperial",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 1,
+      "GreenDice": 0,
+      "Health": 2,
+      "HealthColor": "Red",
+      "Build": "OC",
+      "Box": "Base"
+    },
+    {
+      "name": "Shield Bunker",
+      "Max": 3,
+      "Faction": "Imperial",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": true,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 3,
+      "HealthColor": "Red",
+      "Build": "OC",
+      "Box": "RotE"
+    },
+    {
+      "name": "AT-AT",
+      "Max": 4,
+      "Faction": "Imperial",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 2,
+      "GreenDice": 0,
+      "Health": 3,
+      "HealthColor": "Red",
+      "Build": "OS",
+      "Box": "Base"
+    },
+    {
+      "name": "TIE Fighter",
+      "Max": 24,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "BT",
+      "Box": "Base"
+    },
+    {
+      "name": "TIE Striker",
+      "Max": 6,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 1,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "BT",
+      "Box": "RotE"
+    },
+    {
+      "name": "Assault Carrier",
+      "Max": 8,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 4,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 1,
+      "GreenDice": 0,
+      "Health": 2,
+      "HealthColor": "Red",
+      "Build": "BC",
+      "Box": "Base"
+    },
+    {
+      "name": "Star Destroyer",
+      "Max": 8,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 6,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 2,
+      "GreenDice": 0,
+      "Health": 4,
+      "HealthColor": "Red",
+      "Build": "BS",
+      "Box": "Base"
+    },
+    {
+      "name": "Super Star Destroyer",
+      "Max": 2,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 8,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 2,
+      "RedDice": 3,
+      "GreenDice": 0,
+      "Health": 6,
+      "HealthColor": "Red",
+      "Build": "",
+      "Box": "Base"
+    },
+    {
+      "name": "Interdictor",
+      "Max": 3,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 4,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 2,
+      "Health": 4,
+      "HealthColor": "Red",
+      "Build": "",
+      "Box": "RotE"
+    },
+    {
+      "name": "Death Star Under Construction",
+      "Max": 1,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": true,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 4,
+      "HealthColor": "Black",
+      "Build": "",
+      "Box": "Base"
+    },
+    {
+      "name": "Death Star",
+      "Max": 2,
+      "Faction": "Imperial",
+      "Theater": "Space",
+      "Transport": 8,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 4,
+      "GreenDice": 0,
+      "Health": 9999,
+      "HealthColor": "",
+      "Build": "",
+      "Box": "Base"
+    },
+    {
+      "name": "Rebel Trooper",
+      "Max": 21,
+      "Faction": "Rebel",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "OT",
+      "Box": "Base"
+    },
+    {
+      "name": "Rebel Vanguard",
+      "Max": 6,
+      "Faction": "Rebel",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 1,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "OT",
+      "Box": "RotE"
+    },
+    {
+      "name": "Airspeeder",
+      "Max": 6,
+      "Faction": "Rebel",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 1,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 1,
+      "GreenDice": 0,
+      "Health": 2,
+      "HealthColor": "Red",
+      "Build": "OC",
+      "Box": "Base"
+    },
+    {
+      "name": "Golan Arms Turret",
+      "Max": 3,
+      "Faction": "Rebel",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": true,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 2,
+      "Health": 3,
+      "HealthColor": "Red",
+      "Build": "OC",
+      "Box": "RotE"
+    },
+    {
+      "name": "Shield Generator",
+      "Max": 3,
+      "Faction": "Rebel",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": true,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 3,
+      "HealthColor": "Red",
+      "Build": "OS",
+      "Box": "Base"
+    },
+    {
+      "name": "Ion Cannon",
+      "Max": 3,
+      "Faction": "Rebel",
+      "Theater": "Ground",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": true,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 3,
+      "HealthColor": "Red",
+      "Build": "OS",
+      "Box": "Base"
+    },
+    {
+      "name": "X-Wing",
+      "Max": 8,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "BT",
+      "Box": "Base"
+    },
+    {
+      "name": "Y-Wing",
+      "Max": 12,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 0,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 1,
+      "GreenDice": 0,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "BT",
+      "Box": "Base"
+    },
+    {
+      "name": "U-Wing",
+      "Max": 6,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 1,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 1,
+      "Health": 1,
+      "HealthColor": "Black",
+      "Build": "BT",
+      "Box": "RotE"
+    },
+    {
+      "name": "Rebel Transport",
+      "Max": 4,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 4,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 0,
+      "Health": 2,
+      "HealthColor": "Red",
+      "Build": "BT",
+      "Box": "Base"
+    },
+    {
+      "name": "Corellian Corvette",
+      "Max": 4,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 2,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 1,
+      "GreenDice": 0,
+      "Health": 2,
+      "HealthColor": "Red",
+      "Build": "BC",
+      "Box": "Base"
+    },
+    {
+      "name": "Nebulon-B Frigate",
+      "Max": 3,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 3,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 0,
+      "RedDice": 0,
+      "GreenDice": 2,
+      "Health": 3,
+      "HealthColor": "Red",
+      "Build": "BC",
+      "Box": "RotE"
+    },
+    {
+      "name": "Mon Cala Cruiser",
+      "Max": 3,
+      "Faction": "Rebel",
+      "Theater": "Space",
+      "Transport": 4,
+      "NeedsTransport": 0,
+      "Immobile": false,
+      "BlackDice": 1,
+      "RedDice": 2,
+      "GreenDice": 0,
+      "Health": 4,
+      "HealthColor": "Red",
+      "Build": "BS",
+      "Box": "Base"
+    }
+  ],
+  "portraits": {
+    "Chirrut Imwe": "/assets/imported/d64468b8c03e198e86313fae76c890a34b846ad0f9e9026f8840b59698f7eca4.jpg",
+    "Jyn Erso": "/assets/imported/1ff599a7150490df3148058b06d759d66bad4090ed618b682848096e13f35fd1.jpg",
+    "Cassian Andor": "/assets/imported/0600247cf5bbb38598e868dbb772a36ec2e8ba26a7abacafa5078c5778c9a31e.jpg",
+    "Saw Gerrera": "/assets/imported/131e8de31f643e9ed1aa9ea5d900bdd3ad5bdd1d4eae081d5dd425766c2ed268.jpg",
+    "Admiral Ackbar": "/assets/imported/5279acff7739ab64eedc0c59e1ef468987a4d7e64e420278a2f896fb0cae9f90.jpg",
+    "Chewbacca": "/assets/imported/435b261e129382d5f886ec07a0fa32f790778d5e797dbaccac0326ea196afa30.jpg",
+    "Lando Calrissian": "/assets/imported/71cdd780ee29ba8887658178957623dfd9b7d2b7c5dd6118ad0608899aed1135.jpg",
+    "Han Solo": "/assets/imported/6a046c7b487d51be759084fba0442d6e5a57b1e3e9e2d1090872270b83440ee0.jpg",
+    "General Madine": "/assets/imported/fd420deeea2e1bd7bb4d645ae1dfed1bb46b05fc2cd1387881a08fbc3a65521d.jpg",
+    "Luke Skywalker": "/assets/imported/216d96038f437389ed9533e63e1bce768be0b5018f7f05a531c6134d18210dfb.jpg",
+    "Obi-Wan Kenobi": "/assets/imported/d0aa09ea33ab6fff514e7d68c08440ffaf70bd1485e96ea4023a9a71bf3715f3.jpg",
+    "Wedge Antilles": "/assets/imported/95b7f9fb622d3cdaef20c6377f21612b11e39036977d0bbcd74eb606f7bd5e32.jpg",
+    "Luke Skywalker (Jedi)": "/assets/imported/d48d54d106f404a3f335267fd1e78b0ed1535d9325251d09a7bba808fafc13b2.jpg",
+    "Jabba the Hutt": "/assets/imported/ed7396ad033dae0a0bdafa4227f5ec8b9a629a7638e0d0314f7e91dd0e64eb31.jpg",
+    "Krennic's Finest": "/assets/imported/e8e488ec166d3888ffa4338b9e856e2e6c1678d27cabb28694d5e076ba6c2516.jpg",
+    "Admiral Motti": "/assets/imported/a18d42296dcc89c937870f6ca39c0626d9861cfe6adfd89d045a73258860f149.jpg",
+    "Director Krennic": "/assets/imported/333753b01e8877f1a23fa5ac8fb348a28e4b7c6ee2452000b8e740326219a0b8.jpg",
+    "Janus Greejatus": "/assets/imported/82ab48936dda465eecb655203b14ccb058dfb0236662fd39b16d7f59e3933854.jpg",
+    "Moff Jerjerrod": "/assets/imported/ac69ec46b5fe6bd101b23c77243b7397a2fbb6415b669285f6de8647c8744179.jpg",
+    "General Veers": "/assets/imported/bc095a99060b5817a6f27122c09364bf89e557963d6f396a17f0b98e35cd62b3.jpg",
+    "Colonel Yularen": "/assets/imported/d0e94b086a3e9fec870f4114cf2e0b2b4133c18c5a7c3f30e5aab03159a0f616.jpg",
+    "Boba Fett": "/assets/imported/77d80f821604cff88ba9fb7a906e37304dea54e15ebba7d9aaf3a26691e980cc.jpg",
+    "Soontir Fel": "/assets/imported/c4f213e6a0117506cb72987bd3b43322061ebb95ca093525b55aff0ceffdcf13.jpg",
+    "Admiral Ozzel": "/assets/imported/edfcb61a752371c69a3b4135ef5855b736c1fc49e5783997283ac3f34e2073c1.jpg",
+    "Admiral Piett": "/assets/imported/4340c83490cbb22ba72d66cceb971c882494e63c96be27593b12c87bfbae29f3.jpg",
+    "Mon Mothma": "/assets/imported/a45529039aa40dc4138e8ac97d67932432311b1ead92fe29864e801ea3344c79.jpg",
+    "Jan Dodonna": "/assets/imported/4a1ef0b059b04603666cbd0e3b4802f0d99d20d0ec11526baaf864df61f3f281.jpg",
+    "General Rieekan": "/assets/imported/96b7067676438f5e2b5af0e7dfe6ef763a22b43d1963585e15323a79473c258b.jpg",
+    "Princess Leia": "/assets/imported/dc8fa5f305a0486b22013aed2e7c2f382342e1f6842af9f792e8f0102aee6b4a.jpg",
+    "Emperor Palpatine": "/assets/imported/97215ae0290c25b448fa36671801835f128fa74bb9b0b53e3973ac673915adc5.jpg",
+    "Grand Moff Tarkin": "/assets/imported/3596eb3cb2bfffbccb1aa72db43c54e94804b80451fdc25bd2155f7f8654c015.jpg",
+    "General Tagge": "/assets/imported/3d943182c8c4566873259e8516bf29a9c5308a6c0069453698c61e5656215856.jpg",
+    "Darth Vader": "/assets/imported/9405693b32f72397989fd1659917744042fd51039e0ac6fd74692ecf76e4da42.jpg"
+  },
+  "sourceSha256": "4252c76fa636bccca1d6ca1ad69b2c383455c173dea436edfb0bae40eb5efbd6",
+  "sourceWarnings": [
+    "Asymmetric adjacency in source: ORD MANTELL → ILUM",
+    "Self-adjacency in source: ILUM",
+    "Asymmetric adjacency in source: YAVIN → MANDALORE"
+  ]
+}

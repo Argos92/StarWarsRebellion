@@ -1,0 +1,22 @@
+{
+  "cards": 252,
+  "atlasesAvailable": 14,
+  "atlasesMissing": [],
+  "systems": 32,
+  "units": 26,
+  "images": 196,
+  "warnings": [
+    "Asymmetric adjacency in source: ORD MANTELL → ILUM",
+    "Self-adjacency in source: ILUM",
+    "Asymmetric adjacency in source: YAVIN → MANDALORE"
+  ],
+  "fanExpansionsExcluded": [
+    "ASE",
+    "DotR",
+    "GSDeck",
+    "KotCW",
+    "PotW",
+    "TPoS",
+    "WFL"
+  ]
+}

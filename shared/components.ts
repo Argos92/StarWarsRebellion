@@ -1,0 +1,12 @@
+import data from './tts-components.json' with { type:'json' };
+export const COMPONENTS=data;
+export type CardDefinition=typeof data.cards[number];
+export type CardArtDefinition=NonNullable<CardDefinition['art']>;
+export const CARD_CATALOG=data.cards;
+export const cardById=(id:string)=>CARD_CATALOG.find(c=>c.id===id);
+const russian:Record<string,string>={CORUSCANT:'Корусант',ALDERAAN:'Альдераан','CATO NEIMOIDIA':'Като-Неймодия',CORELLIA:'Кореллия',DANTOOINE:'Дантуин',MYGEETO:'Майгито','ORD MANTELL':'Орд-Мантелл',ILUM:'Илум',DATHOMIR:'Датомир',MANDALORE:'Мандалор',KASHYYYK:'Кашиик',MALASTARE:'Маластар',YAVIN:'Явин',FELUCIA:'Фелуция',SALEUCAMI:'Салукемай','MON CALAMARI':'Мон-Каламари',KESSEL:'Кессель','NAL HUTTA':'Нал-Хатта',TOYDARIA:'Тойдария',BOTHAWUI:'Ботавуи',TATOOINE:'Татуин',RODIA:'Родия',RYLOTH:'Рилот',GEONOSIS:'Джеонозис',UTAPAU:'Утапау',DAGOBAH:'Дагоба',SULLUST:'Салласт',NABOO:'Набу',MUSTAFAR:'Мустафар',BESPIN:'Беспин',HOTH:'Хот',ENDOR:'Эндор'};
+const aliases:Record<string,string>={catoneimoidia:'cato',toydaria:'toyda'};
+export const IMPORTED_SYSTEMS=data.systems.map(s=>[aliases[s.id]??s.id,russian[s.name]??s.name,s.x,s.y,s.kind==='Populous'?'populous':'outer'] as const);
+export const leaderPortraits:Record<string,string>=Object.fromEntries(Object.entries(data.portraits));
+const leaderNames:Record<string,string>={'Лея Органа':'Princess Leia','Мон Мотма':'Mon Mothma','Джан Додонна':'Jan Dodonna','Генерал Риекан':'General Rieekan','Дарт Вейдер':'Darth Vader','Император Палпатин':'Emperor Palpatine','Гранд-мофф Таркин':'Grand Moff Tarkin','Генерал Тагге':'General Tagge'};
+export const portraitFor=(name:string)=>leaderPortraits[leaderNames[name]??name];
