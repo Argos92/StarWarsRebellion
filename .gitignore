@@ -8,3 +8,5 @@ playwright-report/
 materials/assets/
 materials/source/
 __pycache__/
+materials/ocr/
+.tools/
