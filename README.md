@@ -145,3 +145,11 @@ docker compose exec app npm run invite -- rebels
 - `scripts/` — операторские команды и импорт изображений.
 
 Для полной автоматизации остаётся реализовать и проверить отдельные официальные свойства карт, исключения и их сочетания; согласование игроками остаётся явным ограничением текущей версии.
+
+## GitHub Pages: просмотр интерфейса
+
+Pages не запускает Node.js и SQLite: на нём доступна демонстрация, а онлайн-партии требуют игрового сервера. Собственный домен для демонстрации не нужен.
+
+В Settings → Pages → Build and deployment → Source выберите **GitHub Actions**. Workflow `Publish GitHub Pages demo` собирает Vite и публикует только `dist`, с путями под `/StarWarsRebellion/`. Режим `main / (root)` публикует исходный `index.html` со ссылкой на TypeScript и для приложения не подходит.
+
+Адрес после успешного deploy: https://argos92.github.io/StarWarsRebellion/ . Статус публикации смотрите во вкладке Actions. При смене имени репозитория измените параметр `--base` в `.github/workflows/pages.yml`.
