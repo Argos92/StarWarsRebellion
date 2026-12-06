@@ -1,3 +1,6 @@
+import { deploymentAllowed } from "../shared/deployment";
+import { SetupDeploymentEditor } from "./SetupDeploymentEditor";
+import { baseCandidates, setupIssues } from "../shared/setup-flow";
 import { useState, useEffect, useRef } from "react";
 import type { Game, Seat } from "../server/types";
 import type { RuleState } from "../server/rules/model";
@@ -23,6 +26,7 @@ const seats = [
 const labels: Record<string, string> = {
   rulesBase: "Выбрать тайную базу",
   rulesSetupMove: "Стартовая дислокация",
+  rulesUnassign: "Отменить назначение задания",
   rulesAssign: "Назначить задание",
   rulesActivate: "Активировать систему",
   rulesRevealMission: "Раскрыть задание",
@@ -87,17 +91,40 @@ export function RulesPanel({
   busy,
   send,
   cardRequest,
+  error,
+  actionRequest,
 }: {
+  actionRequest?: { type: string; at: number } | null;
+  error?: string;
   g: State;
   selected: string;
   busy: boolean;
   cardRequest?: { id: string; at: number } | null;
   send: (type: string, p: Record<string, any>) => Promise<unknown>;
 }) {
+  const [recruitCard, setRecruitCard] = useState(""),
+    [productionSlot, setProductionSlot] = useState(""),
+    [productionType, setProductionType] = useState(""),
+    [deployId, setDeployId] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
   const [form, setForm] = useState<string | null>(null),
     [operations, setOperations] = useState<Record<string, any>[]>([]),
     [source, setSource] = useState("context");
+  useEffect(() => {
+    if (!form) return;
+    const close = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && !busy) setForm(null);
+    };
+    document.addEventListener("keydown", close);
+    return () => document.removeEventListener("keydown", close);
+  }, [form, busy]);
+  useEffect(() => {
+    if (actionRequest) {
+      setForm(actionRequest.type);
+      setOperations([]);
+      setSource("context");
+    }
+  }, [actionRequest?.at]);
   useEffect(() => {
     if (cardRequest) {
       sessionStorage.removeItem(
@@ -185,6 +212,14 @@ export function RulesPanel({
       !l.system,
   );
   const ownCards = d.cards.filter((c) => c.seat === s && !c.played);
+  const refreshBlocked =
+    r.refresh?.step === "handLimit"
+      ? ownCards.filter((c) => c.kind === "Задание").length > 10
+      : r.refresh?.step === "production"
+        ? r.refresh.resources[s].some((x) => !x.used)
+        : r.refresh?.step === "deployment"
+          ? d.queue.some((q) => q.seat === s && q.remaining === 0)
+          : false;
   const selectedCard = r.mission
     ? d.cards.find((c) => c.id === r.mission!.cardId)
     : undefined;
@@ -456,27 +491,23 @@ export function RulesPanel({
     </div>
   );
   let fields: React.ReactNode = null;
+  let formCanSubmit = true;
   if (form === "rulesBase")
     fields = select(
       "system",
       "Тайная система",
-      systems.filter((x) => x.value !== "base"),
+      systems.filter((x) => baseCandidates(g).includes(x.value)),
       d.base ?? selected,
     );
   if (form === "rulesSetupMove")
     fields = (
-      <>
-        {select(
-          "id",
-          "Отряд",
-          allUnits.filter((x) =>
-            d.units.some(
-              (u) => u.id === x.value && UNIT_TYPES[u.type].seat === s,
-            ),
-          ),
-        )}
-        {select("system", "Стартовая система", systems, selected)}
-      </>
+      <SetupDeploymentEditor
+        g={g}
+        seat={s}
+        selected={selected}
+        busy={busy}
+        move={(p) => send("rulesSetupMove", p)}
+      />
     );
   if (form === "rulesAssign")
     fields = (
@@ -550,7 +581,11 @@ export function RulesPanel({
         : "Добавить командира из пула",
       [
         { value: "", label: "Не добавлять командира" },
-        ...ownLeaders.map((l) => ({ value: l.id, label: l.name })),
+        ...ownLeaders
+          .filter(
+            (l) => !r.assignments[s].some((a) => a.leaders.includes(l.id)),
+          )
+          .map((l) => ({ value: l.id, label: l.name })),
       ],
     );
   if (form === "rulesActivate")
@@ -749,10 +784,12 @@ export function RulesPanel({
     fields = choices(
       "dice",
       "Кубики для однократного переброса",
-      b!.rolls.map((die, i) => ({
-        value: die.id,
-        label: `${i + 1}: ${die.color} · ${["Пусто", "Попадание", "Прямое", "Спецсвойство"][die.face]}`,
-      })),
+      b!.rolls
+        .filter((die) => !die.rerolled)
+        .map((die, i) => ({
+          value: die.id,
+          label: `${i + 1}: ${die.color} · ${["Пусто", "Попадание", "Прямое", "Спецсвойство"][die.face]}`,
+        })),
     );
   if (form === "rulesCombatHeal")
     fields = (
@@ -772,6 +809,8 @@ export function RulesPanel({
               (u) =>
                 u.id === x.value &&
                 UNIT_TYPES[u.type].seat === s &&
+                u.system === b?.system &&
+                UNIT_TYPES[u.type].theater === b?.theater &&
                 u.damage > 0,
             ),
           ),
@@ -830,13 +869,27 @@ export function RulesPanel({
         )}
       </>
     );
-  if (form === "rulesRecruit")
+  if (form === "rulesRecruit") {
+    const chosen = r.refresh!.recruitOptions[s].includes(recruitCard)
+      ? recruitCard
+      : "";
+    const names =
+      (rulesData.recruitment as Record<string, string[]>)[
+        cardById(chosen)?.title ?? ""
+      ] ?? [];
     fields = (
       <>
         <div className="choice-art-grid">
           {r.refresh!.recruitOptions[s].map((id) => (
             <label key={id}>
-              <input type="radio" name="catalogId" value={id} required />
+              <input
+                type="radio"
+                name="catalogId"
+                value={id}
+                checked={chosen === id}
+                onChange={() => setRecruitCard(id)}
+                required
+              />
               <CardArt
                 art={cardById(id)?.art}
                 title={cardById(id)?.title ?? id}
@@ -845,46 +898,101 @@ export function RulesPanel({
             </label>
           ))}
         </div>
-        {select("leaderName", "Один из изображённых командиров", [
-          { value: "", label: "Первый доступный с выбранной карты" },
-          ...Object.keys(rulesData.leaders).map((name) => ({
-            value: name,
-            label: name,
-          })),
-        ])}
-        {select("retireLeader", "Кого убрать при превышении 8 командиров", [
-          { value: "", label: "Не требуется" },
-          ...leaders.filter((l) =>
-            d.leaders.some((x) => x.id === l.value && x.seat === s),
-          ),
-        ])}
+        <div key={chosen}>
+          {select("leaderName", "Один из изображённых командиров", [
+            { value: "", label: "Первый доступный с выбранной карты" },
+            ...names.map((name) => ({
+              value: name,
+              label:
+                name +
+                (d.leaders.some((l) => l.name === name)
+                  ? " · уже завербован"
+                  : ""),
+            })),
+          ])}
+        </div>
+        {d.leaders.filter((l) => l.seat === s).length >= 8 &&
+          select(
+            "retireLeader",
+            "Кого убрать, если новый командир превысит предел 8",
+            [
+              { value: "", label: "Выберите командира при необходимости" },
+              ...leaders.filter((l) =>
+                d.leaders.some(
+                  (x) => x.id === l.value && x.seat === s && !r.captured[x.id],
+                ),
+              ),
+            ],
+          )}
+        {!chosen && (
+          <p className="muted">
+            Сначала выберите карту: появятся только изображённые на ней
+            командиры.
+          </p>
+        )}
       </>
     );
-  if (form === "rulesProduce")
+  }
+  if (form === "rulesProduce") {
+    const slots = r
+      .refresh!.resources[s].map((slot, i) => ({ slot, i }))
+      .filter((x) => !x.slot.used);
+    const index = slots.some((x) => String(x.i) === productionSlot)
+      ? Number(productionSlot)
+      : slots[0]?.i;
+    const slot =
+      index === undefined ? undefined : r.refresh!.resources[s][index];
+    const units = Object.entries(UNIT_TYPES).filter(
+      ([id, u]) =>
+        u.seat === s &&
+        u.buildIcon === slot?.icon &&
+        d.units.filter((x) => x.type === id).length +
+          d.queue.filter((q) => q.type === id).length <
+          (u.max ?? Infinity),
+    );
     fields = (
       <>
-        {select(
-          "slot",
-          "Ресурс системы",
-          r
-            .refresh!.resources[s].map((x, i) => ({ x, i }))
-            .filter(({ x }) => !x.used)
-            .map(({ x, i }) => ({
-              value: String(i),
-              label: `${systemName(x.system)} · ${x.icon} · очередь ${x.queue}`,
-            })),
-        )}
-        {select("unitType", "Отряд (должен соответствовать ресурсу)", [
-          { value: "", label: "Пропустить этот ресурс" },
-          ...Object.entries(UNIT_TYPES)
-            .filter(([, u]) => u.seat === s && u.buildIcon)
-            .map(([value, u]) => ({
-              value,
-              label: `${u.name} · ${u.buildIcon}`,
-            })),
-        ])}
+        <label>
+          Ресурс системы
+          <select
+            name="slot"
+            value={index ?? ""}
+            onChange={(e) => {
+              setProductionSlot(e.target.value);
+              setProductionType("");
+            }}
+          >
+            {slots.map(({ slot, i }) => (
+              <option value={i} key={i}>
+                {systemName(slot.system)} · {slot.icon} · очередь {slot.queue}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Отряд для этого ресурса
+          <select
+            name="unitType"
+            value={
+              units.some(([id]) => id === productionType) ? productionType : ""
+            }
+            onChange={(e) => setProductionType(e.target.value)}
+          >
+            <option value="">Пропустить этот ресурс</option>
+            {units.map(([id, u]) => (
+              <option key={id} value={id}>
+                {u.name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <p className="muted">
+          Показаны только отряды вашей стороны с нужным символом ресурса и
+          доступными компонентами.
+        </p>
       </>
     );
+  }
   if (form === "rulesReturnToReserve")
     fields = select(
       "id",
@@ -1013,19 +1121,48 @@ export function RulesPanel({
         </div>
       </>
     );
-  if (form === "rulesDeploy")
+  if (form === "rulesDeploy") {
+    const queue = d.queue.filter((q) => q.seat === s && q.remaining === 0),
+      chosen = queue.find((q) => q.id === deployId) ?? queue[0];
+    const destinations = chosen
+      ? systems.filter((x) => deploymentAllowed(g, s, x.value, chosen.type))
+      : [];
+    formCanSubmit = destinations.length > 0;
     fields = (
       <>
-        {select(
-          "id",
-          "Готовый отряд",
-          d.queue
-            .filter((q) => q.seat === s && q.remaining === 0)
-            .map((q) => ({ value: q.id, label: UNIT_TYPES[q.type].name })),
+        <label>
+          Готовый отряд
+          <select
+            name="id"
+            value={chosen?.id ?? ""}
+            onChange={(e) => setDeployId(e.target.value)}
+          >
+            {queue.map((q) => (
+              <option value={q.id} key={q.id}>
+                {UNIT_TYPES[q.type].name}
+              </option>
+            ))}
+          </select>
+        </label>
+        <div key={chosen?.id}>
+          {select(
+            "system",
+            "Система дислокации",
+            destinations,
+            destinations.some((x) => x.value === selected)
+              ? selected
+              : destinations[0]?.value,
+          )}
+        </div>
+        {!destinations.length && (
+          <p className="setup-warning">
+            Нет допустимой системы. Закройте форму и оставьте отряд на первом
+            делении очереди.
+          </p>
         )}
-        {select("system", "Система дислокации", systems, selected)}
       </>
     );
+  }
   if (form === "rulesDiscardMission")
     fields = select(
       "cardId",
@@ -1187,13 +1324,40 @@ export function RulesPanel({
           {g.status === "setup" && (
             <div className="notice">
               Настройки подготовлены автоматически. Альянс выбирает базу, затем
-              обе стороны подтверждают дислокацию.{" "}
+              обе стороны подтверждают дислокацию. Империя не видит положение
+              базы.{" "}
               {s === "rebels" && (
                 <strong>
                   Текущая база: {d.base ? systemName(d.base) : "не выбрана"}
                 </strong>
               )}
             </div>
+          )}
+          {g.status === "setup" && (
+            <>
+              <ol className="setup-steps">
+                <li>
+                  {s === "rebels"
+                    ? d.base
+                      ? "Тайная база выбрана"
+                      : "Выберите тайную базу"
+                    : "Тайную базу выбирает только Альянс; её положение вам недоступно"}
+                </li>
+                <li>Распределите свои стартовые силы</li>
+                <li>Подтвердите свою подготовку и дождитесь соперника</li>
+              </ol>
+              {setupIssues(g, s).map((issue) => (
+                <p key={issue.code} className="setup-warning">
+                  {issue.text}
+                </p>
+              ))}
+              {g.settings.approvals.includes(s) && (
+                <p className="notice">
+                  Ваша подготовка подтверждена. Изменение базы или расстановки
+                  снимет подтверждения обеих сторон.
+                </p>
+              )}
+            </>
           )}
           {d.phase === "assignment" && g.status === "active" && (
             <div className="assignment-list">
@@ -1212,6 +1376,27 @@ export function RulesPanel({
                 </div>
               ))}
             </div>
+          )}
+          {g.status === "active" &&
+            d.phase === "assignment" &&
+            d.ready.includes(s) && (
+              <p className="notice">
+                Назначения завершены. Ждём готовности соперника.
+              </p>
+            )}
+          {r.refresh?.ready.includes(s) && (
+            <p className="notice">
+              Вы завершили этот шаг обновления. Ждём соперника.
+            </p>
+          )}
+          {refreshBlocked && (
+            <p className="setup-warning">
+              {r.refresh?.step === "production"
+                ? "Выберите производство или пропуск для каждого ресурса."
+                : r.refresh?.step === "deployment"
+                  ? "Дислоцируйте готовые отряды или оставьте их в очереди."
+                  : "Сбросьте лишние задания: на руке должно остаться не больше 10."}
+            </p>
           )}
           {r.mission && (
             <div className="notice">
@@ -1331,8 +1516,10 @@ export function RulesPanel({
                     }
                     disabled={
                       busy ||
+                      (a === "rulesRefreshNext" && refreshBlocked) ||
                       (a === "rulesSetupConfirm" &&
-                        g.settings.approvals.includes(s))
+                        (g.settings.approvals.includes(s) ||
+                          setupIssues(g, s).length > 0))
                     }
                     onClick={() => (direct[a] ? act(a) : open(a))}
                   >
@@ -1484,12 +1671,20 @@ export function RulesPanel({
                 }
               }}
             >
+              {error && (
+                <div className="alert" role="alert">
+                  {error}
+                </div>
+              )}
               {fields}
               <button
                 type="submit"
+                hidden={form === "rulesSetupMove"}
                 className="button primary full"
                 disabled={
-                  busy || (form === "rulesProposeEffects" && !operations.length)
+                  busy ||
+                  !formCanSubmit ||
+                  (form === "rulesProposeEffects" && !operations.length)
                 }
               >
                 {busy ? "Сохраняем…" : "Подтвердить"}

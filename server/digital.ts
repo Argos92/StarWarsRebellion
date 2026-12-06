@@ -140,7 +140,12 @@ const ownLeader = (d: Digital, s: Seat, id: string) => {
   return l;
 };
 export function digitalActions(g: Game, s: Seat) {
-  if (g.status === "setup") return ["setBase", "setupUnit", "addCatalogCard"];
+  if (g.status === "setup")
+    return [
+      ...(s === "rebels" ? ["setBase"] : []),
+      "setupUnit",
+      "addCatalogCard",
+    ];
   if (g.status !== "active") return [];
   const d = g.digital!;
   const a = ["rollDice", "addCard", "addCatalogCard", "playCard"];
@@ -153,9 +158,9 @@ export function digitalActions(g: Game, s: Seat) {
       "loyalty",
       "queueUnit",
       "damageUnit",
-      "relocateBase",
+      ...(s === "rebels" ? ["relocateBase"] : []),
       "adjustTracks",
-      "drawProbe",
+      ...(s === "empire" ? ["drawProbe"] : []),
       "deployUnit",
     );
   if (d.phase === "refresh" && !d.ready.includes(s)) a.push("refreshReady");
@@ -186,11 +191,22 @@ export function applyDigital(g: Game, s: Seat, c: Command) {
       }
       break;
     case "setupUnit": {
-      const u = d.units.find((x) => x.id === p.id);
-      need(u && UNIT_TYPES[u.type].seat === s, "UNIT_NOT_FOUND");
+      const ids = p.units ?? [p.id];
+      need(
+        Array.isArray(ids) &&
+          ids.length > 0 &&
+          ids.length <= 100 &&
+          new Set(ids).size === ids.length,
+        "INVALID_UNITS",
+      );
+      const selected = ids.map((id: string) => {
+        const u = d.units.find((x) => x.id === id);
+        need(u && UNIT_TYPES[u.type].seat === s, "UNIT_NOT_FOUND");
+        return u;
+      });
       const target = system(p.system);
       need(target !== "base" || s === "rebels", "INVALID_SYSTEM");
-      u.system = target;
+      for (const u of selected) u.system = target;
       g.settings.approvals = [];
       log = "Изменена стартовая дислокация";
       break;

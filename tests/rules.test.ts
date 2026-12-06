@@ -1032,3 +1032,167 @@ test("threaten the core counts neighboring systems but not a hidden base; captur
   cmd(t, "rebels", "rulesScoreObjective", { cardId: "tested-goal" });
   t.db.close();
 });
+
+test("setup actions match each faction and guessed base commands cannot be used by the Empire", () => {
+  const s = prepared();
+  assert.ok(!s.snapshot("empire").availableActions.includes("rulesBase"));
+  assert.ok(s.snapshot("rebels").availableActions.includes("rulesBase"));
+  const before = s.game().revision;
+  assert.throws(
+    () => cmd(s, "empire", "rulesBase", { system: "hoth" }),
+    /ACTION_UNAVAILABLE/,
+  );
+  assert.equal(s.game().revision, before);
+  assert.equal(s.snapshot("empire").digital!.base, null);
+  s.db.close();
+});
+test("batch setup moves only owned figures atomically and invalidates both confirmations", () => {
+  const s = prepared(),
+    g = s.game(),
+    base = g.digital!.probeDeck[0];
+  cmd(s, "rebels", "rulesBase", { system: base });
+  cmd(s, "rebels", "rulesSetupConfirm");
+  cmd(s, "empire", "rulesSetupConfirm");
+  const units = s
+      .game()
+      .digital!.units.filter((u) => UNIT_TYPES[u.type].seat === "rebels")
+      .slice(0, 3)
+      .map((u) => u.id),
+    enemy = s.game().digital!.units.find((u) => u.type === "storm")!;
+  const target = Object.keys(SYSTEM_DATA).find(
+    (id) =>
+      !s
+        .game()
+        .digital!.units.some(
+          (u) => u.system === id && UNIT_TYPES[u.type].seat === "empire",
+        ),
+  )!;
+  assert.throws(
+    () =>
+      cmd(s, "rebels", "rulesSetupMove", {
+        units: [...units, enemy.id],
+        system: target,
+      }),
+    /UNIT_NOT_FOUND/,
+  );
+  assert.deepEqual(s.game().settings.approvals, ["rebels", "empire"]);
+  assert.ok(
+    s
+      .game()
+      .digital!.units.filter((u) => units.includes(u.id))
+      .every((u) => u.system === "base"),
+  );
+  cmd(s, "rebels", "rulesSetupMove", { units, system: target });
+  assert.ok(
+    s
+      .game()
+      .digital!.units.filter((u) => units.includes(u.id))
+      .every((u) => u.system === target),
+  );
+  assert.deepEqual(s.game().settings.approvals, []);
+  assert.equal(s.snapshot("empire").digital!.base, null);
+  const remaining = s
+    .game()
+    .digital!.units.find(
+      (u) => UNIT_TYPES[u.type].seat === "rebels" && u.system === "base",
+    )!;
+  const other = Object.keys(SYSTEM_DATA).find(
+    (id) =>
+      id !== target &&
+      !s
+        .game()
+        .digital!.units.some(
+          (u) => u.system === id && UNIT_TYPES[u.type].seat === "empire",
+        ),
+  )!;
+  assert.throws(
+    () =>
+      cmd(s, "rebels", "rulesSetupMove", {
+        units: [remaining.id],
+        system: other,
+      }),
+    /ONE_REBEL_START_SYSTEM/,
+  );
+  s.db.close();
+});
+test("fixed construction group cannot move and an empty imperial garrison blocks confirmation", () => {
+  const s = prepared(),
+    g = s.game(),
+    construction = g.digital!.units.find((u) => u.type === "unfinished")!;
+  assert.throws(
+    () =>
+      cmd(s, "empire", "rulesSetupMove", {
+        units: [construction.id],
+        system: g.rules!.startingImperial[0],
+      }),
+    /FIXED_START_GROUP/,
+  );
+  const from = g.rules!.startingImperial[0],
+    to = g.rules!.startingImperial[1],
+    troops = g
+      .digital!.units.filter((u) => u.type === "storm" && u.system === from)
+      .map((u) => u.id);
+  cmd(s, "empire", "rulesSetupMove", { units: troops, system: to });
+  assert.throws(
+    () => cmd(s, "empire", "rulesSetupConfirm"),
+    /IMPERIAL_GARRISON_REQUIRED/,
+  );
+  cmd(s, "empire", "rulesSetupMove", { units: [troops[0]], system: from });
+  cmd(s, "empire", "rulesSetupConfirm");
+  assert.deepEqual(s.game().settings.approvals, ["empire"]);
+  s.db.close();
+});
+test("sandbox also hides faction-exclusive actions and accepts bulk setup", () => {
+  const s = new Store(":memory:");
+  for (const seat of ["empire", "rebels"] as Seat[]) s.redeem(s.invite(seat));
+  assert.ok(!s.snapshot("empire").availableActions.includes("setBase"));
+  assert.ok(s.snapshot("rebels").availableActions.includes("setBase"));
+  const ids = s
+    .game()
+    .digital!.units.filter((u) => UNIT_TYPES[u.type].seat === "rebels")
+    .slice(0, 2)
+    .map((u) => u.id);
+  cmd(s, "rebels", "setupUnit", { units: ids, system: "hoth" });
+  assert.ok(
+    s
+      .game()
+      .digital!.units.filter((u) => ids.includes(u.id))
+      .every((u) => u.system === "hoth"),
+  );
+  s.db.close();
+});
+
+test("combat offers healing and rerolls only when they can be used; healing consumes the die", () => {
+  const s = active();
+  commandPhase(s);
+  save(s, (g) => {
+    g.digital!.units = [
+      { id: "hurt", type: "corvette", system: "naboo", damage: 1 },
+      { id: "enemy", type: "assault", system: "naboo", damage: 0 },
+    ];
+    beginBattle(g, "naboo", "rebels", []);
+    const b = g.rules!.battle!;
+    b.step = "attack";
+    b.rolled = true;
+    b.rolls = [{ id: "special", face: 0, color: "red", rerolled: false }];
+  });
+  assert.ok(!s.snapshot("rebels").availableActions.includes("rulesCombatHeal"));
+  assert.ok(
+    !s.snapshot("rebels").availableActions.includes("rulesCombatReroll"),
+  );
+  save(s, (g) => {
+    g.rules!.battle!.rolls[0].face = 3;
+    g.digital!.leaders.find((l) => l.name === "Лея Органа")!.system = "naboo";
+  });
+  assert.ok(s.snapshot("rebels").availableActions.includes("rulesCombatHeal"));
+  assert.ok(
+    s.snapshot("rebels").availableActions.includes("rulesCombatReroll"),
+  );
+  cmd(s, "rebels", "rulesCombatHeal", { dieId: "special", unitId: "hurt" });
+  assert.equal(s.game().digital!.units.find((u) => u.id === "hurt")!.damage, 0);
+  assert.ok(!s.snapshot("rebels").availableActions.includes("rulesCombatHeal"));
+  assert.ok(
+    !s.snapshot("rebels").availableActions.includes("rulesCombatReroll"),
+  );
+  s.db.close();
+});

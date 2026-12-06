@@ -1,3 +1,4 @@
+import { setupIssues } from "../../shared/setup-flow";
 import { CARD_CATALOG, cardById } from "../../shared/components";
 import { SYSTEMS } from "../../shared/catalog";
 import { event, need } from "../game";
@@ -190,43 +191,10 @@ export function validateSetup(g: Game) {
   const d = g.digital!,
     r = g.rules!;
   need(d.base && d.probeDeck.includes(d.base), "BASE_UNAVAILABLE");
-  for (const id of r.startingImperial)
-    need(
-      d.units.some((u) => u.system === id && u.type === "storm"),
-      "IMPERIAL_GARRISON_REQUIRED",
-    );
-  const outside = [
-    ...new Set(
-      d.units
-        .filter(
-          (u) =>
-            u.system !== "base" &&
-            [
-              "trooper",
-              "speeder",
-              "vanguard",
-              "xwing",
-              "ywing",
-              "uwing",
-              "transport",
-              "corvette",
-            ].includes(u.type),
-        )
-        .map((u) => u.system),
-    ),
-  ];
-  need(outside.length <= 1, "ONE_REBEL_START_SYSTEM");
-  need(
-    outside.every(
-      (id) =>
-        !d.units.some(
-          (u) =>
-            u.system === id &&
-            ["storm", "tie", "destroyer", "assault"].includes(u.type),
-        ),
-    ),
-    "ENEMY_IN_START_SYSTEM",
-  );
+  for (const seat of ["empire", "rebels"] as Seat[]) {
+    const issues = setupIssues(g, seat);
+    need(!issues.length, issues[0]?.code ?? "INVALID_SETUP");
+  }
   d.probeDeck = d.probeDeck.filter((id) => id !== d.base);
   r.setupDone = true;
 }

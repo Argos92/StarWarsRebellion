@@ -249,7 +249,22 @@ export function battleActions(g: Game, s: Seat) {
     return actor === s
       ? [
           b.rolled ? "rulesFinishAttack" : "rulesCombatRoll",
-          ...(b.rolled ? ["rulesCombatReroll", "rulesCombatHeal"] : []),
+          ...(b.rolled &&
+          !b.rerollDone &&
+          tacticValue(g, s, b.system, b.theater) > 0 &&
+          b.rolls.some((d) => !d.rerolled)
+            ? ["rulesCombatReroll"]
+            : []),
+          ...(b.rolled &&
+          b.rolls.some(
+            (d) =>
+              d.face === 3 &&
+              own(g, s).some(
+                (u) => u.damage > 0 && UNIT_TYPES[u.type].color === d.color,
+              ),
+          )
+            ? ["rulesCombatHeal"]
+            : []),
         ]
       : [];
   }
@@ -558,6 +573,7 @@ export function combatCommand(g: Game, s: Seat, type: string, p: any) {
       "INVALID_HEAL",
     );
     die.face = 0;
+    die.rerolled = true;
     u.damage--;
     event(g, s, "rules:combatHeal", "Снят урон", { unitId: u.id });
   }

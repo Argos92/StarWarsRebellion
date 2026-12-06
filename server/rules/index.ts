@@ -1,4 +1,9 @@
 import {
+  setupDestinations,
+  setupUnitLocked,
+  setupIssues,
+} from "../../shared/setup-flow";
+import {
   resolveImmediate,
   objectiveWindow,
   scoreObjective,
@@ -56,7 +61,7 @@ function coreRuleActions(g: Game, s: Seat): string[] {
   if (g.status === "setup")
     return [
       "rulesProposeEffects",
-      "rulesBase",
+      ...(s === "rebels" ? ["rulesBase"] : []),
       "rulesSetupMove",
       "rulesSetupConfirm",
       ...(g.settings.approvals.length === 2 ? ["rulesStart"] : []),
@@ -88,19 +93,32 @@ function coreRuleActions(g: Game, s: Seat): string[] {
   if (d.phase === "assignment")
     return d.ready.includes(s)
       ? ["rulesProposeEffects"]
-      : ["rulesProposeEffects", "rulesAssign", "rulesUnassign", "rulesReady"];
+      : [
+          "rulesProposeEffects",
+          "rulesAssign",
+          ...(r.assignments[s].length ? ["rulesUnassign"] : []),
+          "rulesReady",
+        ];
   if (d.phase === "refresh") {
     const f = r.refresh!;
     if (f.ready.includes(s)) return ["rulesProposeEffects"];
     return [
       ...["rulesProposeEffects"],
-      "rulesDiscardMission",
+      ...(f.step === "handLimit" ? ["rulesDiscardMission"] : []),
       ...(f.step === "recruit"
         ? ["rulesRecruit"]
         : f.step === "production"
-          ? ["rulesProduce", "rulesRefreshNext"]
+          ? [
+              ...(f.resources[s].some((x) => !x.used) ? ["rulesProduce"] : []),
+              "rulesRefreshNext",
+            ]
           : f.step === "deployment"
-            ? ["rulesDeploy", "rulesReturnToReserve", "rulesRefreshNext"]
+            ? [
+                ...(d.queue.some((q) => q.seat === s && q.remaining === 0)
+                  ? ["rulesDeploy", "rulesReturnToReserve"]
+                  : []),
+                "rulesRefreshNext",
+              ]
             : ["rulesRefreshNext"]),
     ];
   }
@@ -108,7 +126,7 @@ function coreRuleActions(g: Game, s: Seat): string[] {
     return [
       "rulesProposeEffects",
       "rulesActivate",
-      "rulesRevealMission",
+      ...(r.assignments[s].length ? ["rulesRevealMission"] : []),
       "rulesPass",
       ...(s === "rebels" && !d.baseRevealed ? ["rulesRevealBase"] : []),
     ];
@@ -301,23 +319,46 @@ export function applyRule(g: Game, s: Seat, c: Command) {
     g.settings.approvals = [];
     event(g, s, "rules:base", "Альянс выбрал тайную базу");
   } else if (c.type === "rulesSetupMove") {
-    const u = d.units.find((u) => u.id === p.id && owner(u) === s);
-    need(u, "UNIT_NOT_FOUND");
+    const ids = p.units ?? [p.id];
     need(
-      SYSTEM_DATA[p.system] || (p.system === "base" && s === "rebels"),
-      "INVALID_SYSTEM",
+      Array.isArray(ids) &&
+        ids.length > 0 &&
+        ids.length <= 100 &&
+        new Set(ids).size === ids.length,
+      "INVALID_UNITS",
     );
-    if (s === "empire")
+    const selected = ids.map((id: string) => {
+      const u = d.units.find((u) => u.id === id && owner(u) === s);
+      need(u, "UNIT_NOT_FOUND");
+      need(!setupUnitLocked(g, id), "FIXED_START_GROUP");
+      return u;
+    });
+    need(setupDestinations(g, s).includes(p.system), "INVALID_START_SYSTEM");
+    if (s === "rebels")
       need(
-        r.startingImperial.includes(p.system) ||
-          d.units.some((x) => x.type === "unfinished" && x.system === p.system),
-        "IMPERIAL_START_SYSTEM_REQUIRED",
+        new Set(
+          d.units
+            .filter((u) => owner(u) === s)
+            .map((u) => (ids.includes(u.id) ? p.system : u.system))
+            .filter((id) => id !== "base"),
+        ).size <= 1,
+        "ONE_REBEL_START_SYSTEM",
       );
-    else need(!unitsAt(g, p.system, "empire").length, "ENEMY_PRESENT");
-    u.system = p.system;
+    for (const u of selected) u.system = p.system;
+    event(
+      g,
+      s,
+      "rules:setupMoved",
+      `Перемещены стартовые отряды: ${selected.length}`,
+      {
+        count: selected.length,
+        ...(p.system === "base" ? {} : { system: p.system }),
+      },
+    );
     g.settings.approvals = [];
   } else if (c.type === "rulesSetupConfirm") {
-    if (s === "rebels") need(d.base, "BASE_REQUIRED");
+    const issues = setupIssues(g, s);
+    need(!issues.length, issues[0]?.code ?? "INVALID_SETUP");
     need(!g.settings.approvals.includes(s), "ALREADY_CONFIRMED");
     g.settings.approvals.push(s);
   } else if (c.type === "rulesStart") {

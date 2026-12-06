@@ -1,3 +1,5 @@
+import { deploymentAllowed } from "../../shared/deployment";
+export { deploymentAllowed } from "../../shared/deployment";
 import { refreshPersistentObjectives } from "./objectives";
 import { randomUUID } from "node:crypto";
 import type { Game, Seat } from "../types";
@@ -118,46 +120,6 @@ export function recruitment(g: Game, s: Seat, p: any) {
   f.ready.push(s);
   event(g, s, "rules:recruit", `Завербован командир: ${name}`);
   if (f.ready.length === 2) afterRecruit(g);
-}
-export function deploymentAllowed(
-  g: Game,
-  s: Seat,
-  system: string,
-  type: string,
-) {
-  const r = g.rules!,
-    d = g.digital!,
-    f = r.refresh!;
-  if (
-    (f.deployments[system === "base" && d.baseRevealed ? d.base! : system] ??
-      0) >= 2 ||
-    r.sabotaged.includes(system) ||
-    r.destroyedSystems.includes(system)
-  )
-    return false;
-  if (system === "base")
-    return (
-      s === "rebels" &&
-      !d.baseRevealed &&
-      !!d.base &&
-      !unitsAt(g, d.base, "empire").length &&
-      d.loyalty[d.base] !== "empire"
-    );
-  if (unitsAt(g, system, s === "empire" ? "rebels" : "empire").length)
-    return false;
-  if (
-    d.loyalty[system] === s ||
-    (s === "empire" && r.subjugated.includes(system))
-  )
-    return true;
-  if (s === "empire") {
-    if (type === "bunker" && unitsAt(g, system, s, "ground").length)
-      return true;
-    return unitsAt(g, system, s, "ground").some(
-      (u) => u.type === "bunker" && (u as any).deployedRound !== g.round,
-    );
-  }
-  return false;
 }
 export function refreshCommand(g: Game, s: Seat, type: string, p: any) {
   const r = g.rules!,
